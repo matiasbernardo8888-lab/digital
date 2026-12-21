@@ -134,6 +134,34 @@ a{color:#7FE3F5}a:hover{color:#FFFFFF}
 </style>
 </helmet>
 <div class="{{ rootClass }}" translate="no" style="min-height: 100vh; display: flex; background: #090B0F; color: #FFFFFF; font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 15px; line-height: 1.5">
+<sc-if value="{{ tour.on }}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; inset: 0; z-index: 90; pointer-events: auto">
+<div aria-hidden="true" style="position: fixed; left: {{ tour.hx }}; top: {{ tour.hy }}; width: {{ tour.hw }}; height: {{ tour.hh }}; border-radius: {{ tour.hr }}; box-shadow: 0 0 0 9999px rgba(4,6,9,0.74), 0 0 0 3px #38D9F5, 0 0 28px rgba(56,217,245,0.55); transition: left .35s ease, top .35s ease, width .35s ease, height .35s ease; pointer-events: none"></div>
+<div class="tour-card glass-bar" role="dialog" aria-modal="true" aria-label="Tour do SORA" style="position: fixed; left: {{ tour.cx }}; top: {{ tour.cy }}; width: {{ tour.cw }}; opacity: {{ tour.vis }}; transition: opacity .25s ease, left .35s ease, top .35s ease; display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: 22px; border: 1px solid rgba(150,200,225,0.3); background: rgba(22,27,35,0.96); color: #FFFFFF; box-shadow: 0 24px 60px rgba(0,0,0,0.6)">
+<div style="display: flex; align-items: center; gap: 12px">
+<img src="./assets/c512f6b4fc3ef4f74081fb981b0e790e.webp" alt="" style="width: 54px; height: auto; flex-shrink: 0; filter: drop-shadow(0 0 10px rgba(56,217,245,0.35))">
+<div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7FE3F5">{{ tour.count }}</span>
+<strong style="font-size: 18px; line-height: 1.25">{{ tour.title }}</strong>
+</div>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #D9E2EA">{{ tour.text }}</p>
+<div aria-hidden="true" style="display: flex; gap: 5px; align-items: center">
+<sc-for list="{{ tour.dots }}" as="dt" hint-placeholder-count="9">
+<span style="width: {{ dt.w }}; height: 7px; border-radius: 999px; background: {{ dt.bg }}; transition: width .25s ease"></span>
+</sc-for>
+</div>
+<div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap">
+<button class="ghost" onClick="{{ tour.skip }}" style="min-height: 44px; padding: 0 12px; border: 0; border-radius: 999px; background: transparent; color: #A3ADBA; font-size: 14px; font-weight: 600; cursor: pointer">Pular tour</button>
+<span style="flex-grow: 1"></span>
+<sc-if value="{{ tour.hasBack }}" hint-placeholder-val="{{ true }}">
+<button class="ghost" onClick="{{ tour.back }}" style="min-height: 44px; padding: 0 16px; border: 1px solid #2B323D; border-radius: 999px; background: transparent; color: #FFFFFF; font-size: 14px; font-weight: 600; cursor: pointer">Voltar</button>
+</sc-if>
+<button class="btn tour-next" onClick="{{ tour.next }}" style="min-height: 44px; padding: 0 20px; border: 0; border-radius: 999px; background: linear-gradient(135deg, #0A7898, #2563EB); color: #FFFFFF; font-size: 15px; font-weight: 700; cursor: pointer">{{ tour.nextLabel }}</button>
+</div>
+</div>
+</div>
+</sc-if>
 <sc-if value="{{ saleToast.show }}" hint-placeholder-val="{{ false }}">
 <div role="status" aria-live="polite" class="sale-toast glass-bar" style="position: fixed; top: calc(12px + env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); z-index: 60; width: min(420px, calc(100% - 24px)); display: flex; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 20px; background: rgba(26,31,40,0.96); border: 1px solid rgba(56,217,245,0.55); box-shadow: 0 18px 48px rgba(0,0,0,0.7), 0 0 24px rgba(14,165,200,0.35); backdrop-filter: blur(12px)">
 <img src="{{ saleToast.icon }}" alt="" style="width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0; object-fit: cover">
@@ -1152,6 +1180,10 @@ a{color:#7FE3F5}a:hover{color:#FFFFFF}
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
 </button>
 </div>
+<button class="ghost" onClick="{{ tourAgain }}" style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 16px; border: 1px solid rgba(56,217,245,0.35); background: rgba(14,165,200,0.08); color: #FFFFFF; cursor: pointer; text-align: left">
+<img src="./assets/c512f6b4fc3ef4f74081fb981b0e790e.webp" alt="" style="width: 40px; height: auto; flex-shrink: 0">
+<span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 15px">Ver tour de novo</strong><span style="font-size: 13px; color: #A3ADBA">O robô mostra de novo onde fica cada coisa no SORA.</span></span>
+</button>
 
 <div style="background: #13171D; border: 1px solid #2B323D; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 14px">
 <h3 style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #7FE3F5">Notificação de venda aprovada</h3>
@@ -1304,7 +1336,8 @@ class Component extends DCLogic {
       logoMsg: '',
       notifMsg: '',
       isOwner: false,
-      saleToast: null
+      saleToast: null,
+      tour: null
     };
     this.DEFAULTS = JSON.stringify(base);
     try {
@@ -1398,6 +1431,7 @@ class Component extends DCLogic {
   componentDidMount() {
     var self = this;
     this.checkOwner();
+    try { if (!localStorage.getItem('sora-tour-v1')) setTimeout(function () { if (!self.state.tour) self.tourStart(); }, 1600); } catch (e) {}
     this.revKeyFn = function (e) {
       if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
       var t = e.target, tag = t && t.tagName;
@@ -1435,6 +1469,8 @@ class Component extends DCLogic {
   }
 
   componentWillUnmount() {
+    if (this.tourKey) window.removeEventListener('keydown', this.tourKey, true);
+    if (this.tourResize) window.removeEventListener('resize', this.tourResize);
     if (this.revKeyFn) window.removeEventListener('keydown', this.revKeyFn);
     if (this.typeTimer) clearInterval(this.typeTimer);
     if (this.gsapTick && window.gsap) window.gsap.ticker.remove(this.gsapTick);
@@ -3203,6 +3239,82 @@ class Component extends DCLogic {
   notifPerm() {
     try { return ('Notification' in window) ? Notification.permission : 'unsupported'; } catch (e) { return 'unsupported'; }
   }
+  tourSteps() {
+    var navBtn = function (label) {
+      var b = [...document.querySelectorAll('nav[aria-label="Navegação principal"] button')].filter(function (x) { return x.innerText.trim() === label; })[0];
+      return b || null;
+    };
+    var q = function (sel) { return function () { return document.querySelector(sel); }; };
+    var closed = { menuOpen: false, showSettings: false, showSearch: false };
+    var open = { menuOpen: true, showSettings: false, showSearch: false };
+    return [
+      { st: Object.assign({ screen: 'dash' }, closed), title: 'Bem-vindo ao SORA! 👋', text: 'Em menos de 1 minuto eu te mostro onde fica cada coisa. O caminho é simples: achar empresas sem site → criar o site com IA → mandar a proposta → registrar a venda.' },
+      { st: closed, el: q('button[aria-label="Menu"]'), title: 'Seu menu', text: 'Toque aqui para abrir o menu. Todas as telas do SORA ficam nele.' },
+      { st: open, el: function () { return navBtn('Nichos'); }, title: '1. Nichos: ache clientes', text: 'Escolha um nicho (barbearia, dentista…) e toque em “Achar empresas” para ver empresas sem site na cidade que quiser. Dali mesmo você cria o site com IA.' },
+      { st: open, el: function () { return navBtn('Prompts'); }, title: '2. Prompts: a mensagem pronta', text: 'Mensagens prontas para mandar às empresas pelo WhatsApp, já no idioma de cada país. É só copiar e enviar.' },
+      { st: open, el: function () { return navBtn('Vendas'); }, title: '3. Vendas: registre o que vendeu', text: 'Fechou uma venda? Anote aqui. Marque “Pago” quando o cliente pagar e o faturamento aparece no Dashboard.' },
+      { st: open, el: function () { return navBtn('Academia'); }, title: 'Academia: aprenda o passo a passo', text: 'Aulas curtas mostrando como criar, vender e entregar os sites.' },
+      { st: closed, el: q('button[aria-label="Buscar"]'), title: 'Busca', text: 'Não achou alguma coisa? Procure aqui qualquer tela ou nicho.' },
+      { st: closed, el: q('button[aria-label="Configurações"]'), title: 'Configurações', text: 'Coloque seu nome (ele entra nas mensagens), ative o aviso de venda no celular e ajuste o resto aqui.' },
+      { st: Object.assign({ screen: 'dash' }, closed), title: 'Tudo pronto! 🚀', text: 'Comece pelo menu → Nichos. Quer ver este tour de novo? É só ir em Configurações → Ver tour de novo.' }
+    ];
+  }
+  tourStart() {
+    var self = this;
+    if (!this.tourKey) {
+      this.tourKey = function (e) {
+        if (!self.state.tour) return;
+        if (e.key === 'Escape') { e.preventDefault(); self.tourEnd(); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); self.tourGo(self.state.tour.i + 1); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); self.tourGo(self.state.tour.i - 1); }
+      };
+      window.addEventListener('keydown', this.tourKey, true);
+      this.tourResize = function () { if (self.state.tour) self.tourLayout(); };
+      window.addEventListener('resize', this.tourResize);
+    }
+    this.tourGo(0);
+  }
+  tourEnd() {
+    try { localStorage.setItem('sora-tour-v1', String(Date.now())); } catch (e) {}
+    this.setState({ tour: null, menuOpen: false });
+  }
+  tourGo(i) {
+    var steps = this.tourSteps();
+    if (i < 0) return;
+    if (i >= steps.length) { this.tourEnd(); return; }
+    var self = this, step = steps[i];
+    this.setState(Object.assign({}, step.st, { tour: { i: i, ready: false } }), function () {
+      setTimeout(function () { self.tourLayout(); }, 260);
+    });
+  }
+  tourLayout() {
+    var t = this.state.tour; if (!t) return;
+    var steps = this.tourSteps(), step = steps[t.i];
+    var vw = window.innerWidth, vh = window.innerHeight, pad = 8;
+    var el = step.el ? step.el() : null;
+    var r = el && el.getBoundingClientRect ? el.getBoundingClientRect() : null;
+    if (r && (r.width === 0 || r.height === 0)) r = null;
+    var cw = Math.min(360, vw - 32);
+    var card = document.querySelector('.tour-card');
+    var ch = card ? card.offsetHeight : 230;
+    var hole, cx, cy;
+    if (r) {
+      hole = { x: r.left - pad, y: r.top - pad, w: r.width + pad * 2, h: r.height + pad * 2 };
+      cx = Math.max(16, Math.min(vw - cw - 16, r.left + r.width / 2 - cw / 2));
+      if (r.bottom + pad + 14 + ch < vh - 12) cy = r.bottom + pad + 14;
+      else if (r.top - pad - 14 - ch > 12) cy = r.top - pad - 14 - ch;
+      else { cy = Math.max(12, (vh - ch) / 2); if (r.left > vw / 2) cx = Math.max(16, r.left - cw - 20); else cx = Math.min(vw - cw - 16, r.right + 20); }
+    } else {
+      hole = { x: vw / 2, y: vh / 2, w: 0, h: 0 };
+      cx = (vw - cw) / 2; cy = Math.max(12, (vh - ch) / 2);
+    }
+    this.setState({ tour: Object.assign({}, t, { ready: true, hole: hole, cx: cx, cy: cy, cw: cw }) }, function () {
+      var c = document.querySelector('.tour-card');
+      if (c && Math.abs(c.offsetHeight - ch) > 4) setTimeout(function () { if (this && this.state) {} }, 0);
+      var b = document.querySelector('.tour-card .tour-next'); if (b) try { b.focus({ preventScroll: true }); } catch (e) {}
+    });
+    if (card && Math.abs(card.offsetHeight - ch) > 4) this.tourLayout();
+  }
   checkOwner() {
     // Só a conta do dono vê as configurações avançadas de notificação.
     var self = this, tries = 0;
@@ -4117,6 +4229,20 @@ class Component extends DCLogic {
       onCalcHospedagem: function (e) { self.setIn('calc', 'hospedagem', e.target.value); },
       showSettings: st.showSettings,
       openSettings: function () { self.setState({ showSettings: true }); },
+      tourAgain: function () { self.setState({ showSettings: false }, function () { self.tourStart(); }); },
+      tour: (function () {
+        var t = st.tour; var steps = self.tourSteps();
+        if (!t) return { on: false, title: '', text: '', count: '', dots: [], nextLabel: '', hasBack: false };
+        var step = steps[t.i] || steps[0], h = t.hole || { x: window.innerWidth / 2, y: window.innerHeight / 2, w: 0, h: 0 };
+        return {
+          on: true, title: step.title, text: step.text, count: 'Passo ' + (t.i + 1) + ' de ' + steps.length,
+          hx: h.x + 'px', hy: h.y + 'px', hw: h.w + 'px', hh: h.h + 'px', hr: h.w ? '18px' : '0',
+          cx: (t.cx || 16) + 'px', cy: (t.cy || 80) + 'px', cw: (t.cw || 320) + 'px', vis: t.ready ? '1' : '0',
+          dots: steps.map(function (_, k) { return { bg: k === t.i ? '#38D9F5' : 'rgba(255,255,255,0.22)', w: k === t.i ? '18px' : '7px' }; }),
+          hasBack: t.i > 0, nextLabel: t.i === steps.length - 1 ? 'Começar' : 'Próximo',
+          next: function () { self.tourGo(t.i + 1); }, back: function () { self.tourGo(t.i - 1); }, skip: function () { self.tourEnd(); }
+        };
+      })(),
       closeSettings: function () { self.setState({ showSettings: false, confirmReset: false }); },
       logo: st.agency.logo,
       saleToast: st.saleToast ? Object.assign({ show: true }, st.saleToast, { icon: st.saleToast.icon || './assets/e9f39bf40d2658b1778ac6eb7ee21e5b.webp' }) : { show: false, title: '', body: '', icon: './assets/e9f39bf40d2658b1778ac6eb7ee21e5b.webp' },
