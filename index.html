@@ -2218,7 +2218,7 @@ class Component extends DCLogic {
   }
   atPatch(patch) { this.setState({ at: Object.assign({}, this.state.at, patch) }); }
   loadQuota() {
-    // Plano Mensal = sites ilimitados; Vitalício = 17 criações por mês (o servidor é quem conta e bloqueia).
+    // Plano Mensal = 24 criações por mês; Vitalício = 70 (o servidor é quem conta e bloqueia).
     var self = this, client = window.soraAuth;
     if (!client) return;
     client.auth.getSession().then(function (r) {
@@ -3120,7 +3120,7 @@ class Component extends DCLogic {
     var client = window.soraAuth;
     if (!client) { self.atPatch({ status: 'error', msg: 'Disponível no site do Sora, depois de entrar na sua conta.' }); return; }
     var q = st.siteQuota;
-    if (q && q.limit && q.used >= q.limit) { self.atPatch({ status: 'error', msg: 'Você já usou as ' + q.limit + ' criações de site deste mês do plano Vitalício. Novas criações liberam no dia 1º do próximo mês. Para criar sites ilimitados, use o plano Mensal.' }); return; }
+    if (q && q.limit && q.used >= q.limit) { self.atPatch({ status: 'error', msg: 'Você já usou as ' + q.limit + ' criações de site deste mês do seu plano. Novas criações liberam no dia 1º do próximo mês.' }); return; }
     var genId = Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
     var frames = (self.atFrames || []).slice();
     var premium = !!atS.premium, usePremium = premium && frames.length > 0;
@@ -3928,7 +3928,7 @@ class Component extends DCLogic {
         msgBorder: atS.status === 'error' ? 'rgba(248,113,113,0.5)' : (atS.status === 'done' ? 'rgba(74,222,128,0.5)' : 'rgba(56,217,245,0.5)'),
         busy: busy, goOpacity: busy ? '0.6' : '1',
         hasQuota: !!st.siteQuota,
-        quotaPlan: st.siteQuota && st.siteQuota.limit ? 'PLANO VITALÍCIO' : 'PLANO MENSAL',
+        quotaPlan: st.siteQuota && st.siteQuota.plan === 'vitalicio' ? 'PLANO VITALÍCIO' : 'PLANO MENSAL',
         quotaLabel: !st.siteQuota ? '' : (st.siteQuota.limit ? Math.max(0, st.siteQuota.limit - st.siteQuota.used) + ' de ' + st.siteQuota.limit + ' criações de site restantes este mês' : 'Criações de site ilimitadas'),
         quotaHint: st.siteQuota && st.siteQuota.limit ? 'Renova todo dia 1º. Cada clique em “Gerar” conta 1 criação.' : '',
         quotaBg: st.siteQuota && st.siteQuota.limit && st.siteQuota.used >= st.siteQuota.limit ? 'rgba(220,38,38,0.14)' : 'rgba(14,165,200,0.12)',

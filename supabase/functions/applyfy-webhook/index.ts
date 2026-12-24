@@ -98,8 +98,15 @@ export function findEvent(body: any): string {
   return found.join(' | ')
 }
 
-// Plano comprado, pelo nome do produto/oferta da Applyfy: "Vitalício" = 17 sites por mês; o resto = Mensal (ilimitado).
+// Plano comprado: primeiro pelo código da oferta (o produto vitalício se chama só "SoraSites" na Applyfy),
+// depois pelo nome do produto/oferta. Mensal = 24 sites por mês; Vitalício = 70 (limites em gerar-site).
+const OFFER_PLANS: Record<string, 'mensal' | 'vitalicio'> = { MI46PJB: 'vitalicio', D6VFTI2: 'mensal' }
 export function findPlan(body: any): 'mensal' | 'vitalicio' | null {
+  for (const p of ['offerCode', 'data.offerCode', 'transaction.offerCode', 'offer.code', 'data.offer.code']) {
+    const v = get(body, p)
+    const byOffer = typeof v === 'string' ? OFFER_PLANS[v.trim().toUpperCase()] : undefined
+    if (byOffer) return byOffer
+  }
   const names: string[] = []
   const paths = ['product.name', 'data.product.name', 'offer.name', 'data.offer.name', 'plan.name', 'data.plan.name',
     'productName', 'data.productName', 'offerName', 'data.offerName', 'order.product.name', 'data.order.product.name']

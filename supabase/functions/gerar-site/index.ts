@@ -10,7 +10,8 @@ type Env = { url: string; serviceKey: string; anonKey: string; openrouterKey: st
 
 const MODEL = 'google/gemini-2.5-flash'
 const MAX_PROMPT = 20000
-const LIFETIME_LIMIT = 17 // criações de site por mês no plano Vitalício
+// Criações de site por mês em cada plano (iguais aos da página de vendas)
+const PLAN_LIMITS = { mensal: 24, vitalicio: 70 }
 
 const cors = {
   'access-control-allow-origin': '*',
@@ -176,11 +177,12 @@ export async function handle(req: Request, env: Env, doFetch: typeof fetch = fet
     return json(403, { error: 'Sua conta não tem uma assinatura ativa do Sora.' })
   }
 
-  // 3) Limite do plano: Mensal = ilimitado; Vitalício = 17 sites por mês (conta por clique em "Gerar").
+  // 3) Limite do plano: Mensal = 24 sites por mês; Vitalício = 70 sites por mês (conta por clique em "Gerar").
   let body: any = {}
   try { body = await req.json() } catch { /* corpo inválido */ }
   const plan = sub.plan === 'vitalicio' ? 'vitalicio' : 'mensal'
-  const limit = plan === 'vitalicio' ? LIFETIME_LIMIT : 0
+  const limit = PLAN_LIMITS[plan]
+  const planName = plan === 'vitalicio' ? 'Vitalício' : 'Mensal'
   const now = new Date()
   const monthStart = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1)).toISOString()
   const svc = { apikey: env.serviceKey, authorization: `Bearer ${env.serviceKey}` }
@@ -200,7 +202,7 @@ export async function handle(req: Request, env: Env, doFetch: typeof fetch = fet
     ])
     if (imgBlock) return imgBlock
     if (limit && usedIds.size >= limit && !(genId && recentIds.has(genId))) {
-      return json(429, { error: `Você já usou as ${limit} criações de site deste mês do plano Vitalício.`, quota: quota(usedIds.size) })
+      return json(429, { error: `Você já usou as ${limit} criações de site deste mês do plano ${planName}.`, quota: quota(usedIds.size) })
     }
     const shot = SHOTS[String(body?.shot)] ? String(body.shot) : 'hero'
     const pPrompt = photoPrompt(shot, body?.nicho, body?.cidade, body?.estilo)
@@ -221,7 +223,7 @@ export async function handle(req: Request, env: Env, doFetch: typeof fetch = fet
   ])
   if (userBlock) return userBlock
   if (limit && usedIds.size >= limit && !(genId && recentIds.has(genId))) {
-    return json(429, { error: `Você já usou as ${limit} criações de site deste mês do plano Vitalício. Novas criações liberam no dia 1º do próximo mês. Para criar sites ilimitados, use o plano Mensal.`, quota: quota(usedIds.size) })
+    return json(429, { error: `Você já usou as ${limit} criações de site deste mês do plano ${planName}. Novas criações liberam no dia 1º do próximo mês.${plan === 'mensal' ? ` O plano Vitalício tem ${PLAN_LIMITS.vitalicio} por mês.` : ''}`, quota: quota(usedIds.size) })
   }
   const record = async () => {
     const id = genId || crypto.randomUUID()
