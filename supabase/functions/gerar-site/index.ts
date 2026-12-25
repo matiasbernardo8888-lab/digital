@@ -8,7 +8,8 @@
 
 type Env = { url: string; serviceKey: string; anonKey: string; openrouterKey: string }
 
-const MODEL = 'google/gemini-2.5-flash'
+// Se um modelo sair do OpenRouter, o próximo da lista é usado automaticamente.
+const MODELS = ['google/gemini-3.6-flash', 'google/gemini-3.5-flash', 'google/gemini-3.8-flash']
 const MAX_PROMPT = 20000
 // Criações de site por mês em cada plano (iguais aos da página de vendas)
 const PLAN_LIMITS = { mensal: 24, vitalicio: 70 }
@@ -247,6 +248,7 @@ export async function handle(req: Request, env: Env, doFetch: typeof fetch = fet
   // 4) Chama a IA (no modo conteúdo, com pesquisa na internet sobre o nicho)
   const started = Date.now()
   const research = contentMode && !!body?.research
+  let MODEL = MODELS[0]
   const callAI = (withWeb: boolean) => doFetch('https://openrouter.ai/api/v1/chat/completions', {
     method: 'POST',
     headers: {
@@ -275,10 +277,16 @@ export async function handle(req: Request, env: Env, doFetch: typeof fetch = fet
       ],
     }),
   })
-  let aiRes = await callAI(research)
-  if (!aiRes.ok && research) {
-    console.error('gerar-site pesquisa falhou', aiRes.status, (await aiRes.text().catch(() => '')).slice(0, 300))
-    aiRes = await callAI(false) // sem pesquisa, mas o site sai do mesmo jeito
+  let aiRes!: Response
+  for (const m of MODELS) {
+    MODEL = m
+    aiRes = await callAI(research)
+    if (!aiRes.ok && research && aiRes.status !== 402 && aiRes.status !== 403) {
+      console.error('gerar-site pesquisa falhou', m, aiRes.status, (await aiRes.text().catch(() => '')).slice(0, 300))
+      aiRes = await callAI(false) // sem pesquisa, mas o site sai do mesmo jeito
+    }
+    if (aiRes.ok || aiRes.status === 402 || aiRes.status === 403) break
+    console.error('gerar-site modelo falhou', m, aiRes.status, (await aiRes.clone().text().catch(() => '')).slice(0, 300))
   }
   const ai = await aiRes.json().catch(() => ({}))
   if (!aiRes.ok) {
