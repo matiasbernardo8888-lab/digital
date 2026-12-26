@@ -30,18 +30,18 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
 <style>
 body{margin:0;background:#070B1F}
-a{color:#8EC5FF}a:hover{color:#FFFFFF}
+a{color:#7CCBFF}a:hover{color:#FFFFFF}
 .sora *{box-sizing:border-box}
 .sora button,.sora input,.sora select,.sora textarea{font-family:inherit}
 .sora input,.sora select,.sora textarea{color-scheme:dark}
-.sora input:focus,.sora select:focus,.sora textarea:focus{outline:2px solid #2F7BFF;outline-offset:1px}
-.sora button:focus-visible,.sora a:focus-visible{outline:2px solid #8EC5FF;outline-offset:2px}
+.sora input:focus,.sora select:focus,.sora textarea:focus{outline:2px solid #1F7BFF;outline-offset:1px}
+.sora button:focus-visible,.sora a:focus-visible{outline:2px solid #7CCBFF;outline-offset:2px}
 .sora .btn{transition:transform .15s ease,box-shadow .15s ease,filter .15s ease}
-.sora .btn:hover{filter:brightness(1.1);transform:translateY(-1px);box-shadow:0 10px 28px rgba(47,123,255,.4)}
+.sora .btn:hover{filter:brightness(1.1);transform:translateY(-1px);box-shadow:0 10px 28px rgba(31,123,255,.4)}
 .sora .ghost{transition:background .15s ease}
 .sora .ghost:hover{background:rgba(255,255,255,.08)}
 .sora .card{transition:border-color .2s ease,transform .2s ease}
-.sora .lift:hover{border-color:#2F7BFF;transform:translateY(-2px)}
+.sora .lift:hover{border-color:#1F7BFF;transform:translateY(-2px)}
 /* Vidro (estilo "liquid glass") só nas barras e nos botões */
 .sora .glass-bar{background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.03)),rgba(12,17,44,.55)!important;-webkit-backdrop-filter:blur(22px) saturate(180%)!important;backdrop-filter:blur(22px) saturate(180%)!important;border-color:rgba(255,255,255,.16)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.22),inset 0 -1px 0 rgba(255,255,255,.04),0 18px 44px rgba(0,0,0,.45)!important}
 .sora .sale-toast.glass-bar{background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.03)),rgba(14,19,48,.84)!important}
@@ -60,10 +60,10 @@ a{color:#8EC5FF}a:hover{color:#FFFFFF}
 .sora>*{position:relative;z-index:1}
 .sora::before,.sora::after{content:"";position:fixed;z-index:0;pointer-events:none}
 .sora::before{inset:0;background:#05081A url(./assets/5a91c54e657c2b4e089319106b0642b2.jpg) center / cover no-repeat;filter:hue-rotate(38deg) saturate(1.15) brightness(.88)}
-.sora::after{inset:0;background-repeat:repeat;background-size:340px 340px,340px 340px,340px 340px,340px 340px,520px 520px,520px 520px,520px 520px;animation:soraTwinkle 5s ease-in-out infinite alternate;background-image:radial-gradient(1px 1px at 22px 34px,#fff,transparent 100%),radial-gradient(1px 1px at 196px 128px,#D6DEF5,transparent 100%),radial-gradient(1.2px 1.2px at 268px 58px,#fff,transparent 100%),radial-gradient(1px 1px at 98px 262px,#8EC5FF,transparent 100%),radial-gradient(7px 7px at 330px 60px,rgba(120,180,255,.35),transparent 100%),radial-gradient(10px 10px at 120px 410px,rgba(90,160,255,.22),transparent 100%),radial-gradient(5px 5px at 450px 300px,rgba(170,210,255,.3),transparent 100%)}
+.sora::after{inset:0;background-repeat:repeat;background-size:340px 340px,340px 340px,340px 340px,340px 340px,520px 520px,520px 520px,520px 520px;animation:soraTwinkle 5s ease-in-out infinite alternate;background-image:radial-gradient(1px 1px at 22px 34px,#fff,transparent 100%),radial-gradient(1px 1px at 196px 128px,#D6DEF5,transparent 100%),radial-gradient(1.2px 1.2px at 268px 58px,#fff,transparent 100%),radial-gradient(1px 1px at 98px 262px,#7CCBFF,transparent 100%),radial-gradient(7px 7px at 330px 60px,rgba(120,180,255,.35),transparent 100%),radial-gradient(10px 10px at 120px 410px,rgba(90,160,255,.22),transparent 100%),radial-gradient(5px 5px at 450px 300px,rgba(170,210,255,.3),transparent 100%)}
 @keyframes soraTwinkle{from{opacity:.45}to{opacity:.9}}
 .sora .card,.sora article{box-shadow:0 18px 48px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.07) !important}
-.sora .lift:hover{box-shadow:0 22px 60px rgba(47,123,255,.22),inset 0 1px 0 rgba(255,255,255,.1) !important}
+.sora .lift:hover{box-shadow:0 22px 60px rgba(31,123,255,.22),inset 0 1px 0 rgba(255,255,255,.1) !important}
 .sora.plain::before{background:linear-gradient(160deg,#070B1F 0%,#181D25 100%)}
 .sora.plain::after{display:none}
 .sora.calm::after,.sora.calm .screen{animation:none}
@@ -71,23 +71,23 @@ a{color:#8EC5FF}a:hover{color:#FFFFFF}
 .sora .mcard{position:absolute;left:0;top:0;width:76px;height:143px;perspective:600px;will-change:transform;transform:translate3d(-300px,-300px,0)}
 .sora .mcard-in{position:relative;width:100%;height:100%;transform-style:preserve-3d;will-change:transform}
 .sora .mface{position:absolute;inset:0;border-radius:9px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
-.sora .mfront{background-color:#14181E;background-size:cover;background-position:center;box-shadow:0 10px 24px rgba(0,0,0,.45),0 0 14px rgba(47,123,255,.45)}
+.sora .mfront{background-color:#14181E;background-size:cover;background-position:center;box-shadow:0 10px 24px rgba(0,0,0,.45),0 0 14px rgba(31,123,255,.45)}
 .sora .mimg0{background-image:url(./assets/017bab28fcbf70dbd726d87c5bb54847.webp)}
 .sora .mimg1{background-image:url(./assets/fa2eacdcd26f3692be2fe87de7f15199.webp)}
 .sora .mimg2{background-image:url(./assets/b3f3e014bd95956ff3507e84aeb0dac0.webp)}
 .sora .mimg3{background-image:url(./assets/05b6d443ec3237041a041694d710303c.webp)}
 .sora .mimg4{background-image:url(./assets/9d4a8d9eede2d9d101e11704886f48fa.webp)}
-.sora .mback{transform:rotateY(180deg);background:#15191F;border:1px solid #2F7BFF;box-shadow:0 0 26px rgba(47,123,255,.8),0 12px 28px rgba(0,0,0,.5);padding:6px;display:flex;flex-direction:column;gap:4px}
+.sora .mback{transform:rotateY(180deg);background:#15191F;border:1px solid #1F7BFF;box-shadow:0 0 26px rgba(31,123,255,.8),0 12px 28px rgba(0,0,0,.5);padding:6px;display:flex;flex-direction:column;gap:4px}
 .sora .mback::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,.3) 0%,transparent 42%)}
 .sora .mb{border-radius:2px;background:#222B52;flex-shrink:0}
 .sora .mrow{display:flex;gap:3px;flex-shrink:0}
-.sora .mlabel{margin-top:auto;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8EC5FF;text-align:center}
+.sora .mlabel{margin-top:auto;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7CCBFF;text-align:center}
 .sora .magic-mascot{position:absolute;right:16px;bottom:0;width:320px;will-change:transform}
 .sora .magic-glow{position:absolute;left:45.3%;top:26.5%;width:30%;height:30%;border-radius:50%;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(circle,rgba(255,255,255,.9) 0%,rgba(170,230,245,.5) 30%,transparent 68%);animation:magicPulse 2s ease-in-out infinite}
 @keyframes magicPulse{0%,100%{opacity:.12;transform:translate(-50%,-50%) scale(.8)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.18)}}
 .sora .magic-fx{position:absolute;left:-25%;top:-25%;width:150%;height:150%;pointer-events:none}
 @media (min-width:861px){.sora .magic-hero{padding-right:340px !important}}
-.sora .magic-caret{display:inline-block;width:2px;height:1em;margin-left:3px;background:#8EC5FF;vertical-align:-2px;animation:magicCaret 1s steps(1) infinite}
+.sora .magic-caret{display:inline-block;width:2px;height:1em;margin-left:3px;background:#7CCBFF;vertical-align:-2px;animation:magicCaret 1s steps(1) infinite}
 @keyframes magicCaret{50%{opacity:0}}
 @keyframes radarSweep{to{transform:rotate(360deg)}}
 .sora .radar-sweep{animation:radarSweep 1.6s linear infinite}
@@ -97,7 +97,7 @@ a{color:#8EC5FF}a:hover{color:#FFFFFF}
 .sora h1,.sora h2{font-family:Sora,Inter,system-ui,sans-serif;letter-spacing:-.01em}
 .sora .card h2::before{content:"\2726";margin-right:8px;font-size:.62em;vertical-align:.18em;color:#D6DEF5;text-shadow:0 0 10px rgba(214,222,245,.8)}
 .sora h3{letter-spacing:.02em}
-.sora .btn{box-shadow:inset 0 0 0 1px rgba(214,222,245,.28),0 8px 22px rgba(47,123,255,.35)}
+.sora .btn{box-shadow:inset 0 0 0 1px rgba(214,222,245,.28),0 8px 22px rgba(31,123,255,.35)}
 .sora article,.sora .card{border-color:rgba(130,150,230,.3) !important}
 .sora .lift:hover{border-color:rgba(214,222,245,.6) !important}
 .sora .rev-mago{position:absolute;left:10px;top:58px;width:200px;pointer-events:none;z-index:1}
@@ -121,7 +121,7 @@ a{color:#8EC5FF}a:hover{color:#FFFFFF}
 .sora .magic-layer{display:none!important}
 .sora .magic-glow{display:none!important}
 .sora .card h2::before{content:none!important}
-.sora .btn{box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 8px 22px rgba(47,123,255,.28)}
+.sora .btn{box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 8px 22px rgba(31,123,255,.28)}
 .sora article,.sora .card{border-color:rgba(130,150,230,.16)!important}
 .sora .lift:hover{border-color:rgba(142,197,255,.55)!important}
 .sora .brand-word{color:#F2F5F8!important}
@@ -131,32 +131,54 @@ a{color:#8EC5FF}a:hover{color:#FFFFFF}
 .sora.calm .magic-mascot img{animation:none}
 @media (prefers-reduced-motion:reduce){.sora .magic-mascot img{animation:none}}
 @media (max-width:860px){.sora .magic-mascot{width:200px!important;right:0!important}.sora .magic-hero{padding-bottom:190px!important}}
-/* ===== Redesign Strata: azul-marinho, azul elétrico e violeta (tirado da logo) ===== */
-.sora::before{background:radial-gradient(900px 560px at 88% -6%,rgba(47,123,255,.20),transparent 62%),radial-gradient(820px 620px at -8% 108%,rgba(106,77,255,.18),transparent 60%),radial-gradient(700px 500px at 50% 45%,rgba(30,50,140,.10),transparent 70%),linear-gradient(180deg,#070B1F 0%,#05081A 55%,#06061A 100%)!important;filter:none!important}
-.sora::after{display:none!important}
-body{background:#05081A}
-.sora .glass-bar{background:linear-gradient(180deg,rgba(140,170,255,.10),rgba(140,170,255,.03)),rgba(10,15,40,.62)!important;border-color:rgba(140,170,255,.16)!important;box-shadow:inset 0 1px 0 rgba(200,215,255,.16),0 18px 44px rgba(0,0,10,.5)!important}
-.sora header.glass-bar{background:rgba(6,10,30,.72)!important;box-shadow:inset 0 -1px 0 rgba(140,170,255,.12)!important}
-.sora article,.sora .card{background-image:linear-gradient(180deg,rgba(120,150,255,.06),rgba(120,150,255,0) 42%)!important;border-color:rgba(120,150,255,.16)!important;box-shadow:0 20px 50px rgba(0,0,12,.45),inset 0 1px 0 rgba(200,215,255,.07)!important}
-.sora .lift:hover{border-color:rgba(79,176,255,.55)!important;box-shadow:0 22px 60px rgba(47,123,255,.22),inset 0 1px 0 rgba(200,215,255,.1)!important}
-.sora .btn{box-shadow:inset 0 0 0 1px rgba(200,215,255,.16),0 10px 26px rgba(47,123,255,.32)!important}
-.sora .btn:hover{box-shadow:inset 0 0 0 1px rgba(200,215,255,.22),0 14px 34px rgba(106,77,255,.38)!important}
-.sora h1{background:linear-gradient(180deg,#FFFFFF 15%,#AFC3FF 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* ===== Redesign Strata: azul elétrico vivo, com animações ===== */
+.sora::before{background:radial-gradient(1000px 600px at 85% -10%,rgba(31,123,255,.30),transparent 60%),radial-gradient(800px 600px at -10% 110%,rgba(0,140,255,.22),transparent 60%),linear-gradient(180deg,#040A22 0%,#030716 60%,#020512 100%)!important;filter:none!important}
+.sora::after{display:block!important;inset:-20%!important;background:radial-gradient(38% 30% at 30% 30%,rgba(31,123,255,.26),transparent 70%),radial-gradient(30% 26% at 72% 62%,rgba(0,180,255,.20),transparent 70%),radial-gradient(26% 22% at 55% 18%,rgba(90,160,255,.14),transparent 70%)!important;-webkit-mask-image:none!important;mask-image:none!important;filter:blur(40px);opacity:1!important;animation:strataAurora 22s ease-in-out infinite alternate!important}
+@keyframes strataAurora{0%{transform:translate3d(-4%,-3%,0) rotate(0deg) scale(1)}50%{transform:translate3d(5%,4%,0) rotate(8deg) scale(1.08)}100%{transform:translate3d(-2%,6%,0) rotate(-6deg) scale(1.02)}}
+body{background:#030716}
+.sora .glass-bar{background:linear-gradient(180deg,rgba(120,170,255,.10),rgba(120,170,255,.03)),rgba(6,14,42,.62)!important;border-color:rgba(90,160,255,.20)!important;box-shadow:inset 0 1px 0 rgba(190,220,255,.16),0 18px 44px rgba(0,0,10,.5)!important}
+.sora header.glass-bar{background:rgba(3,8,26,.72)!important;box-shadow:inset 0 -1px 0 rgba(31,123,255,.35),0 8px 30px rgba(0,0,0,.35)!important}
+.sora article,.sora .card{background-image:linear-gradient(180deg,rgba(60,140,255,.08),rgba(60,140,255,0) 45%)!important;border-color:rgba(60,140,255,.20)!important;box-shadow:0 20px 50px rgba(0,0,12,.45),inset 0 1px 0 rgba(190,220,255,.08)!important;transition:transform .25s cubic-bezier(.2,.8,.2,1),border-color .25s ease,box-shadow .25s ease!important}
+.sora .lift:hover,.sora article:hover{border-color:rgba(61,184,255,.65)!important;box-shadow:0 0 0 1px rgba(61,184,255,.25),0 22px 60px rgba(31,123,255,.30),inset 0 1px 0 rgba(190,220,255,.12)!important}
+.sora .lift:hover{transform:translateY(-4px)!important}
+/* botões principais: degradê vivo que se move + brilho que passa */
+.sora .btn{background-size:200% 200%!important;animation:strataGrad 6s ease infinite;box-shadow:inset 0 0 0 1px rgba(190,220,255,.18),0 10px 28px rgba(31,123,255,.45)!important}
+.sora .btn[style*="linear-gradient"]{background-image:linear-gradient(120deg,#1F7BFF 0%,#00B4FF 50%,#1F7BFF 100%)!important}
+.sora .btn:hover{box-shadow:inset 0 0 0 1px rgba(190,220,255,.28),0 14px 38px rgba(0,180,255,.55)!important}
+.sora .btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-18deg);animation:strataShine 3.8s ease-in-out infinite;pointer-events:none}
+@keyframes strataGrad{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes strataShine{0%,60%{left:-60%}100%{left:130%}}
+/* entrada das telas e dos cartões em cascata */
+.sora .screen article,.sora .screen .card{animation:strataUp .5s cubic-bezier(.2,.8,.2,1) both}
+.sora .screen article:nth-child(2),.sora .screen .card:nth-child(2){animation-delay:.05s}
+.sora .screen article:nth-child(3),.sora .screen .card:nth-child(3){animation-delay:.1s}
+.sora .screen article:nth-child(4),.sora .screen .card:nth-child(4){animation-delay:.15s}
+.sora .screen article:nth-child(5),.sora .screen .card:nth-child(5){animation-delay:.2s}
+.sora .screen article:nth-child(6),.sora .screen .card:nth-child(6){animation-delay:.25s}
+.sora .screen article:nth-child(n+7),.sora .screen .card:nth-child(n+7){animation-delay:.3s}
+@keyframes strataUp{from{opacity:0;transform:translateY(16px) scale(.985)}to{opacity:1;transform:none}}
+/* logo do topo com brilho pulsando */
+.sora header img{animation:strataGlow 3.2s ease-in-out infinite}
+@keyframes strataGlow{0%,100%{filter:drop-shadow(0 0 6px rgba(31,123,255,.45))}50%{filter:drop-shadow(0 0 16px rgba(0,180,255,.85))}}
+.sora h1{background:linear-gradient(100deg,#FFFFFF 0%,#FFFFFF 40%,#7CCBFF 60%,#FFFFFF 80%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:strataTitle 7s ease-in-out infinite}
+@keyframes strataTitle{0%,100%{background-position:100% 0}50%{background-position:0% 0}}
 .sora h1,.sora h2{font-family:Inter,system-ui,sans-serif!important;font-weight:700;letter-spacing:-.025em}
-.sora input,.sora select,.sora textarea{border-color:rgba(120,150,255,.2)!important}
-.sora input:focus,.sora select:focus,.sora textarea:focus{outline:2px solid #2F7BFF!important;outline-offset:1px}
-.sora ::selection{background:rgba(79,176,255,.35)}
+.sora input,.sora select,.sora textarea{border-color:rgba(60,140,255,.24)!important;transition:border-color .2s ease,box-shadow .2s ease}
+.sora input:focus,.sora select:focus,.sora textarea:focus{outline:none!important;border-color:#3DB8FF!important;box-shadow:0 0 0 3px rgba(31,123,255,.30)!important}
+.sora ::selection{background:rgba(61,184,255,.4)}
+.sora.calm::after,.sora.calm .btn,.sora.calm .btn::after,.sora.calm header img,.sora.calm h1{animation:none!important}
+@media (prefers-reduced-motion:reduce){.sora::after,.sora .btn,.sora .btn::after,.sora header img,.sora h1,.sora .screen article,.sora .screen .card{animation:none!important}}
 </style>
 </helmet>
 <div class="{{ rootClass }}" translate="no" style="min-height: 100vh; display: flex; background: #05081A; color: #FFFFFF; font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 15px; line-height: 1.5">
 <sc-if value="{{ tour.on }}" hint-placeholder-val="{{ false }}">
 <div style="position: fixed; inset: 0; z-index: 90; pointer-events: auto">
-<div aria-hidden="true" style="position: fixed; left: {{ tour.hx }}; top: {{ tour.hy }}; width: {{ tour.hw }}; height: {{ tour.hh }}; border-radius: {{ tour.hr }}; box-shadow: 0 0 0 9999px rgba(4,6,9,0.74), 0 0 0 3px #4FB0FF, 0 0 28px rgba(79,176,255,0.55); transition: left .35s ease, top .35s ease, width .35s ease, height .35s ease; pointer-events: none"></div>
+<div aria-hidden="true" style="position: fixed; left: {{ tour.hx }}; top: {{ tour.hy }}; width: {{ tour.hw }}; height: {{ tour.hh }}; border-radius: {{ tour.hr }}; box-shadow: 0 0 0 9999px rgba(4,6,9,0.74), 0 0 0 3px #3DB8FF, 0 0 28px rgba(79,176,255,0.55); transition: left .35s ease, top .35s ease, width .35s ease, height .35s ease; pointer-events: none"></div>
 <div class="tour-card glass-bar" role="dialog" aria-modal="true" aria-label="Tour do Strata" style="position: fixed; left: {{ tour.cx }}; top: {{ tour.cy }}; width: {{ tour.cw }}; opacity: {{ tour.vis }}; transition: opacity .25s ease, left .35s ease, top .35s ease; display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: 22px; border: 1px solid rgba(130,150,230,0.3); background: rgba(14,19,48,0.96); color: #FFFFFF; box-shadow: 0 24px 60px rgba(0,0,0,0.6)">
 <div style="display: flex; align-items: center; gap: 12px">
 <img src="./assets/c512f6b4fc3ef4f74081fb981b0e790e.webp" alt="" style="width: 54px; height: auto; flex-shrink: 0; filter: drop-shadow(0 0 10px rgba(79,176,255,0.35))">
 <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
-<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #8EC5FF">{{ tour.count }}</span>
+<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #7CCBFF">{{ tour.count }}</span>
 <strong style="font-size: 18px; line-height: 1.25">{{ tour.title }}</strong>
 </div>
 </div>
@@ -172,13 +194,13 @@ body{background:#05081A}
 <sc-if value="{{ tour.hasBack }}" hint-placeholder-val="{{ true }}">
 <button class="ghost" onClick="{{ tour.back }}" style="min-height: 44px; padding: 0 16px; border: 1px solid #222B52; border-radius: 999px; background: transparent; color: #FFFFFF; font-size: 14px; font-weight: 600; cursor: pointer">Voltar</button>
 </sc-if>
-<button class="btn tour-next" onClick="{{ tour.next }}" style="min-height: 44px; padding: 0 20px; border: 0; border-radius: 999px; background: linear-gradient(135deg, #2F7BFF, #6A4DFF); color: #FFFFFF; font-size: 15px; font-weight: 700; cursor: pointer">{{ tour.nextLabel }}</button>
+<button class="btn tour-next" onClick="{{ tour.next }}" style="min-height: 44px; padding: 0 20px; border: 0; border-radius: 999px; background: linear-gradient(135deg, #1F7BFF, #00B4FF); color: #FFFFFF; font-size: 15px; font-weight: 700; cursor: pointer">{{ tour.nextLabel }}</button>
 </div>
 </div>
 </div>
 </sc-if>
 <sc-if value="{{ saleToast.show }}" hint-placeholder-val="{{ false }}">
-<div role="status" aria-live="polite" class="sale-toast glass-bar" style="position: fixed; top: calc(12px + env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); z-index: 60; width: min(420px, calc(100% - 24px)); display: flex; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 20px; background: rgba(26,31,40,0.96); border: 1px solid rgba(79,176,255,0.55); box-shadow: 0 18px 48px rgba(0,0,0,0.7), 0 0 24px rgba(47,123,255,0.35); backdrop-filter: blur(12px)">
+<div role="status" aria-live="polite" class="sale-toast glass-bar" style="position: fixed; top: calc(12px + env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); z-index: 60; width: min(420px, calc(100% - 24px)); display: flex; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 20px; background: rgba(26,31,40,0.96); border: 1px solid rgba(79,176,255,0.55); box-shadow: 0 18px 48px rgba(0,0,0,0.7), 0 0 24px rgba(31,123,255,0.35); backdrop-filter: blur(12px)">
 <img src="{{ saleToast.icon }}" alt="" style="width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0; object-fit: cover">
 <span style="display: flex; flex-direction: column; gap: 2px; min-width: 0; flex-grow: 1"><span style="display: flex; justify-content: space-between; gap: 8px"><strong style="font-size: 15px">{{ saleToast.title }}</strong><span style="font-size: 11px; color: #9AA5C6; white-space: nowrap">Strata · agora</span></span><span style="font-size: 13px; color: #C9D2EE; white-space: pre-line">{{ saleToast.body }}</span></span>
 </div>
@@ -249,7 +271,7 @@ body{background:#05081A}
 <span style="font-size: 22px; font-weight: 800; color: #4ADE80">{{ goal.pct }}%</span>
 </div>
 <div role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{{ goal.bar }}" aria-label="Progresso da meta" style="height: 14px; border-radius: 999px; background: #0C1230; border: 1px solid #222B52; overflow: hidden">
-<div style="height: 100%; width: {{ goal.bar }}%; background: linear-gradient(90deg, #2F7BFF, #D6DEF5); border-radius: 999px; box-shadow: 0 0 14px rgba(214,222,245,0.55); transition: width 0.6s ease"></div>
+<div style="height: 100%; width: {{ goal.bar }}%; background: linear-gradient(90deg, #1F7BFF, #D6DEF5); border-radius: 999px; box-shadow: 0 0 14px rgba(214,222,245,0.55); transition: width 0.6s ease"></div>
 </div>
 <div style="display: flex; justify-content: space-between; gap: 8px">
 <sc-for list="{{ goal.steps }}" as="gs" hint-placeholder-count="3">
@@ -269,27 +291,27 @@ body{background:#05081A}
 <div class="mcard-in">
 <div class="mface mfront {{ c.img }}"></div>
 <div class="mface mback">
-<div class="mrow"><div class="mb" style="width: 10px; height: 4px; background: #2F7BFF"></div><div class="mb" style="flex-grow: 1; height: 4px"></div></div>
+<div class="mrow"><div class="mb" style="width: 10px; height: 4px; background: #1F7BFF"></div><div class="mb" style="flex-grow: 1; height: 4px"></div></div>
 <sc-if value="{{ c.isHome }}" hint-placeholder-val="{{ false }}">
-<div class="mb" style="height: 30px; background: linear-gradient(135deg, #D6DEF5, #2F7BFF)"></div>
+<div class="mb" style="height: 30px; background: linear-gradient(135deg, #D6DEF5, #1F7BFF)"></div>
 <div class="mb" style="height: 4px; width: 70%"></div>
 <div class="mrow"><div class="mb" style="flex-grow: 1; height: 14px"></div><div class="mb" style="flex-grow: 1; height: 14px"></div><div class="mb" style="flex-grow: 1; height: 14px"></div></div>
 <div class="mlabel">Home</div>
 </sc-if>
 <sc-if value="{{ c.isLoja }}" hint-placeholder-val="{{ false }}">
-<div class="mrow"><div class="mb" style="flex-grow: 1; height: 24px; background: #D6DEF5"></div><div class="mb" style="flex-grow: 1; height: 24px; background: #2F7BFF"></div></div>
-<div class="mrow"><div class="mb" style="flex-grow: 1; height: 24px; background: #2F7BFF"></div><div class="mb" style="flex-grow: 1; height: 24px; background: #D6DEF5"></div></div>
+<div class="mrow"><div class="mb" style="flex-grow: 1; height: 24px; background: #D6DEF5"></div><div class="mb" style="flex-grow: 1; height: 24px; background: #1F7BFF"></div></div>
+<div class="mrow"><div class="mb" style="flex-grow: 1; height: 24px; background: #1F7BFF"></div><div class="mb" style="flex-grow: 1; height: 24px; background: #D6DEF5"></div></div>
 <div class="mlabel">Loja</div>
 </sc-if>
 <sc-if value="{{ c.isLanding }}" hint-placeholder-val="{{ false }}">
 <div class="mb" style="height: 6px; width: 80%; align-self: center; background: #FFFFFF"></div>
 <div class="mb" style="height: 4px; width: 60%; align-self: center"></div>
-<div class="mb" style="height: 9px; width: 46%; align-self: center; border-radius: 999px; background: #2F7BFF"></div>
+<div class="mb" style="height: 9px; width: 46%; align-self: center; border-radius: 999px; background: #1F7BFF"></div>
 <div class="mb" style="height: 24px; background: linear-gradient(135deg, #D6DEF5, #111938)"></div>
 <div class="mlabel">Landing</div>
 </sc-if>
 <sc-if value="{{ c.isPortfolio }}" hint-placeholder-val="{{ false }}">
-<div class="mrow"><div class="mb" style="flex-grow: 1; height: 52px; background: #2F7BFF"></div><div style="flex-grow: 1; display: flex; flex-direction: column; gap: 3px"><div class="mb" style="height: 24px; background: #D6DEF5"></div><div class="mb" style="height: 25px"></div></div></div>
+<div class="mrow"><div class="mb" style="flex-grow: 1; height: 52px; background: #1F7BFF"></div><div style="flex-grow: 1; display: flex; flex-direction: column; gap: 3px"><div class="mb" style="height: 24px; background: #D6DEF5"></div><div class="mb" style="height: 25px"></div></div></div>
 <div class="mlabel">Portfólio</div>
 </sc-if>
 </div>
@@ -299,7 +321,7 @@ body{background:#05081A}
 </div>
 <div style="max-width: 100%; padding: 28px 56px; background: radial-gradient(closest-side, rgba(4,6,20,0.72) 0%, rgba(4,6,20,0.45) 55%, transparent 100%); display: flex; flex-direction: column; align-items: center; gap: 6px">
 <span style="font-size: 14px; font-weight: 600; letter-spacing: 0.04em; color: #D6DEF5">{{ greeting }}</span>
-<h1 style="margin: 0; font-size: 40px; font-weight: 700; letter-spacing: -0.02em; text-shadow: 0 0 36px rgba(47,123,255,0.55)">Dashboard</h1>
+<h1 style="margin: 0; font-size: 40px; font-weight: 700; letter-spacing: -0.02em; text-shadow: 0 0 36px rgba(31,123,255,0.55)">Dashboard</h1>
 <p style="margin: 0; color: #C9D2EE; font-size: 16px">Escolha como deseja utilizar a plataforma</p>
 <p aria-label="Aqui quem constrói o futuro é você." style="margin: 8px 0 0; min-height: 1.6em; font-size: 19px; font-weight: 600; color: #BFEFF8; text-shadow: 0 2px 12px rgba(4,6,20,0.9)"><span aria-hidden="true">{{ typedText }}</span><span class="magic-caret" aria-hidden="true"></span></p>
 </div>
@@ -348,7 +370,7 @@ body{background:#05081A}
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px">
 <article class="card lift" style="background: rgba(16,22,52,0.6); backdrop-filter: blur(16px); border: 1px solid #222B52; border-radius: 24px; box-shadow: 0 18px 48px rgba(0,0,0,0.45); padding: 22px; display: flex; flex-direction: column; gap: 14px">
 <div style="display: flex; align-items: center; gap: 12px">
-<div style="width: 48px; height: 48px; flex-shrink: 0; border-radius: 16px; background: rgba(47,123,255,0.16); border: 1px solid rgba(47,123,255,0.4); display: flex; align-items: center; justify-content: center; color: #8EC5FF">
+<div style="width: 48px; height: 48px; flex-shrink: 0; border-radius: 16px; background: rgba(31,123,255,0.16); border: 1px solid rgba(31,123,255,0.4); display: flex; align-items: center; justify-content: center; color: #7CCBFF">
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 6.5a7 7 0 1 0 0 11M3 10h10M3 14h10"></path></svg>
 </div>
 <h3 style="margin: 0; font-size: 19px; font-weight: 700; font-family: Sora, Inter, system-ui, sans-serif; letter-spacing: 0.03em">Vendas</h3>
@@ -359,7 +381,7 @@ body{background:#05081A}
 </article>
 <article class="card lift" style="background: rgba(16,22,52,0.6); backdrop-filter: blur(16px); border: 1px solid #222B52; border-radius: 24px; box-shadow: 0 18px 48px rgba(0,0,0,0.45); padding: 22px; display: flex; flex-direction: column; gap: 14px">
 <div style="display: flex; align-items: center; gap: 12px">
-<div style="width: 48px; height: 48px; flex-shrink: 0; border-radius: 16px; background: rgba(47,123,255,0.16); border: 1px solid rgba(47,123,255,0.4); display: flex; align-items: center; justify-content: center; color: #8EC5FF">
+<div style="width: 48px; height: 48px; flex-shrink: 0; border-radius: 16px; background: rgba(31,123,255,0.16); border: 1px solid rgba(31,123,255,0.4); display: flex; align-items: center; justify-content: center; color: #7CCBFF">
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"></path></svg>
 </div>
 <h3 style="margin: 0; font-size: 19px; font-weight: 700; font-family: Sora, Inter, system-ui, sans-serif; letter-spacing: 0.03em">Nichos</h3>
@@ -370,7 +392,7 @@ body{background:#05081A}
 </article>
 <article class="card lift" style="background: rgba(16,22,52,0.6); backdrop-filter: blur(16px); border: 1px solid #222B52; border-radius: 24px; box-shadow: 0 18px 48px rgba(0,0,0,0.45); padding: 22px; display: flex; flex-direction: column; gap: 14px">
 <div style="display: flex; align-items: center; gap: 12px">
-<div style="width: 48px; height: 48px; flex-shrink: 0; border-radius: 16px; background: rgba(47,123,255,0.16); border: 1px solid rgba(47,123,255,0.4); display: flex; align-items: center; justify-content: center; color: #8EC5FF">
+<div style="width: 48px; height: 48px; flex-shrink: 0; border-radius: 16px; background: rgba(31,123,255,0.16); border: 1px solid rgba(31,123,255,0.4); display: flex; align-items: center; justify-content: center; color: #7CCBFF">
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5zM6 12v5c3 2.5 9 2.5 12 0v-5"></path></svg>
 </div>
 <h3 style="margin: 0; font-size: 19px; font-weight: 700; font-family: Sora, Inter, system-ui, sans-serif; letter-spacing: 0.03em">Academia</h3>
@@ -578,7 +600,7 @@ body{background:#05081A}
 </button>
 </div>
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px">
-<button class="btn" onClick="{{ n.openAtelie }}" aria-expanded="{{ n.atOpen }}" aria-controls="atelie" style="min-height: 40px; padding: 0 10px; border: {{ n.atBorder }}; border-radius: 999px; background: linear-gradient(135deg, #2F7BFF, #6A4DFF); color: #FFFFFF; font-size: 13px; font-weight: 800; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px">
+<button class="btn" onClick="{{ n.openAtelie }}" aria-expanded="{{ n.atOpen }}" aria-controls="atelie" style="min-height: 40px; padding: 0 10px; border: {{ n.atBorder }}; border-radius: 999px; background: linear-gradient(135deg, #1F7BFF, #00B4FF); color: #FFFFFF; font-size: 13px; font-weight: 800; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px">
 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"></path></svg>
 <span>{{ n.atShort }}</span>
 </button>
@@ -638,7 +660,7 @@ body{background:#05081A}
 </select></label>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end">
-<button class="btn" onClick="{{ radar.search }}" disabled="{{ radar.busy }}" style="flex: 1 1 320px; min-height: 60px; padding: 0 28px; border: 0; border-radius: 18px; background: linear-gradient(135deg, #3D8BFF, #6A4DFF); color: #FFFFFF; font-size: 18px; font-weight: 800; cursor: pointer; box-shadow: 0 14px 34px rgba(37,99,235,0.45); opacity: {{ radar.btnOpacity }}">{{ radar.btnLabel }}</button>
+<button class="btn" onClick="{{ radar.search }}" disabled="{{ radar.busy }}" style="flex: 1 1 320px; min-height: 60px; padding: 0 28px; border: 0; border-radius: 18px; background: linear-gradient(135deg, #1F8BFF, #00B4FF); color: #FFFFFF; font-size: 18px; font-weight: 800; cursor: pointer; box-shadow: 0 14px 34px rgba(37,99,235,0.45); opacity: {{ radar.btnOpacity }}">{{ radar.btnLabel }}</button>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #C9D2EE; flex: 0 1 180px"><span>Preço por site ({{ radar.currency }})</span><input type="number" min="0" step="50" value="{{ radar.price }}" onChange="{{ radar.onPrice }}" style="height: 52px; width: 100%; padding: 0 14px; border-radius: 14px; border: 1px solid #222B52; background: #0C1230; color: #FFFFFF; font-size: 16px"></label>
 </div>
 <sc-if value="{{ radar.hasError }}" hint-placeholder-val="{{ false }}">
@@ -682,7 +704,7 @@ body{background:#05081A}
 <div style="display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center">
 <span style="font-size: 15px; font-weight: 800; color: #FACC15">{{ ld.ratingLabel }}</span>
 <span style="font-size: 13px; color: #C9D2EE">{{ ld.reviewsLabel }}</span>
-<span style="font-size: 12px; padding: 2px 8px; border-radius: 999px; border: 1px solid #222B52; color: #8EC5FF">{{ ld.nicheLabel }}</span>
+<span style="font-size: 12px; padding: 2px 8px; border-radius: 999px; border: 1px solid #222B52; color: #7CCBFF">{{ ld.nicheLabel }}</span>
 </div>
 <span style="font-size: 14px; color: #C9D2EE; line-height: 1.45">{{ ld.address }}</span>
 <div style="display: flex; flex-direction: column; gap: 8px; padding: 12px; border-radius: 16px; background: rgba(8,11,30,0.55); border: 1px solid #222B52">
@@ -704,7 +726,7 @@ body{background:#05081A}
 </div>
 <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px">
 <a class="ghost" href="{{ ld.mapsUrl }}" target="_blank" rel="noopener noreferrer" style="height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #222B52; background: #0C1230; color: #FFFFFF; font-size: 14px; font-weight: 700; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 8px">Ver no Google Maps</a>
-<button class="btn" onClick="{{ ld.gen }}" style="min-height: 48px; padding: 0 16px; border: 0; border-radius: 999px; background: linear-gradient(135deg, #2F7BFF, #6A4DFF); color: #FFFFFF; font-size: 14px; font-weight: 800; cursor: pointer; box-shadow: 0 10px 26px rgba(37,99,235,0.35)">✨ Gerar Site Pra Essa Empresa em 1 Clique</button>
+<button class="btn" onClick="{{ ld.gen }}" style="min-height: 48px; padding: 0 16px; border: 0; border-radius: 999px; background: linear-gradient(135deg, #1F7BFF, #00B4FF); color: #FFFFFF; font-size: 14px; font-weight: 800; cursor: pointer; box-shadow: 0 10px 26px rgba(37,99,235,0.35)">✨ Gerar Site Pra Essa Empresa em 1 Clique</button>
 <button class="ghost" onClick="{{ ld.msg.toggle }}" aria-expanded="{{ ld.msg.open }}" style="min-height: 48px; padding: 0 16px; border-radius: 999px; border: 1px solid #22C55E; background: rgba(22,163,74,0.16); color: #FFFFFF; font-size: 14px; font-weight: 800; cursor: pointer">{{ ld.msg.toggleLabel }}</button>
 <sc-if value="{{ ld.msg.open }}" hint-placeholder-val="{{ false }}">
 <div style="display: flex; flex-direction: column; gap: 10px; padding: 14px; border-radius: 16px; background: rgba(8,11,30,0.7); border: 1px solid rgba(74,222,128,0.5)">
@@ -719,7 +741,7 @@ body{background:#05081A}
 <a href="{{ ld.msg.smsHref }}" style="flex: 1 1 160px; min-height: 44px; padding: 0 14px; border-radius: 999px; color: #FFFFFF; font-size: 14px; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #5AA8FF; background: rgba(61,139,255,0.2)">Enviar por SMS</a>
 </sc-if>
 <sc-if value="{{ ld.msg.hasMail }}" hint-placeholder-val="{{ false }}">
-<a href="{{ ld.msg.mailHref }}" style="flex: 1 1 160px; min-height: 44px; padding: 0 14px; border-radius: 999px; color: #FFFFFF; font-size: 14px; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #4FB0FF; background: rgba(47,123,255,0.25)">Enviar por e-mail</a>
+<a href="{{ ld.msg.mailHref }}" style="flex: 1 1 160px; min-height: 44px; padding: 0 14px; border-radius: 999px; color: #FFFFFF; font-size: 14px; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #3DB8FF; background: rgba(31,123,255,0.25)">Enviar por e-mail</a>
 </sc-if>
 <sc-if value="{{ ld.msg.hasMessenger }}" hint-placeholder-val="{{ false }}">
 <a href="{{ ld.msg.messengerHref }}" onClick="{{ ld.msg.copy }}" target="_blank" rel="noopener noreferrer" style="flex: 1 1 160px; min-height: 44px; padding: 0 14px; border-radius: 999px; color: #FFFFFF; font-size: 14px; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #60A5FA; background: rgba(37,99,235,0.2)">Copiar e abrir Messenger</a>
@@ -735,14 +757,14 @@ body{background:#05081A}
 </sc-for>
 </div>
 <sc-if value="{{ radar.hasMore }}" hint-placeholder-val="{{ false }}">
-<button class="ghost" onClick="{{ radar.showMore }}" style="align-self: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid #2F7BFF; background: rgba(47,123,255,0.18); color: #FFFFFF; font-size: 15px; font-weight: 800; cursor: pointer">{{ radar.moreLabel }}</button>
+<button class="ghost" onClick="{{ radar.showMore }}" style="align-self: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid #1F7BFF; background: rgba(31,123,255,0.18); color: #FFFFFF; font-size: 15px; font-weight: 800; cursor: pointer">{{ radar.moreLabel }}</button>
 </sc-if>
 </sc-if>
 </section>
 </sc-if>
 
 <sc-if value="{{ atl.open }}" hint-placeholder-val="{{ false }}">
-<section id="atelie" aria-labelledby="atelie-title" style="background: linear-gradient(160deg, rgba(47,123,255,0.22), rgba(16,22,52,0.75) 45%); backdrop-filter: blur(16px); border: 2px solid #4FB0FF; border-radius: 28px; padding: 22px; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 0 0 4px rgba(47,123,255,0.18), 0 24px 60px rgba(0,0,0,0.55); scroll-margin-top: 90px">
+<section id="atelie" aria-labelledby="atelie-title" style="background: linear-gradient(160deg, rgba(31,123,255,0.22), rgba(16,22,52,0.75) 45%); backdrop-filter: blur(16px); border: 2px solid #3DB8FF; border-radius: 28px; padding: 22px; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 0 0 4px rgba(31,123,255,0.18), 0 24px 60px rgba(0,0,0,0.55); scroll-margin-top: 90px">
 <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px">
 <div style="display: flex; flex-direction: column; gap: 4px">
 <span style="font-family: Sora, Inter, system-ui, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #E8EDFB">ATELIÊ DO SITE</span>
@@ -753,7 +775,7 @@ body{background:#05081A}
 </div>
 
 <div style="background: rgba(12,17,44,0.55); border: 1px solid #222B52; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font-size: 17px; display: flex; align-items: center; gap: 10px"><span style="width: 30px; height: 30px; border-radius: 10px; background: linear-gradient(135deg, #2F7BFF, #6A4DFF); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800; flex-shrink: 0">1</span>Dados da empresa <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; border: 1px solid rgba(244,114,182,0.6); color: #F9A8D4">OBRIGATÓRIO</span></h3>
+<h3 style="margin: 0; font-size: 17px; display: flex; align-items: center; gap: 10px"><span style="width: 30px; height: 30px; border-radius: 10px; background: linear-gradient(135deg, #1F7BFF, #00B4FF); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800; flex-shrink: 0">1</span>Dados da empresa <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; border: 1px solid rgba(244,114,182,0.6); color: #F9A8D4">OBRIGATÓRIO</span></h3>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 12px">
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 500; color: #9AA5C6"><span>Nome da empresa *</span><input type="text" maxLength="120" placeholder="Ex.: Padaria Lisboa" value="{{ atl.info.nome }}" onChange="{{ atl.onNome }}" style="height: 46px; width: 100%; padding: 0 12px; border-radius: 12px; border: 1px solid {{ atl.b_nome }}; background: #0C1230; color: #FFFFFF; font-size: 15px"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 500; color: #9AA5C6"><span>Cidade / País *</span><input type="text" maxLength="120" placeholder="Ex.: Lisboa, Portugal" value="{{ atl.info.cidade }}" onChange="{{ atl.onCidade }}" style="height: 46px; width: 100%; padding: 0 12px; border-radius: 12px; border: 1px solid {{ atl.b_cidade }}; background: #0C1230; color: #FFFFFF; font-size: 15px"></label>
@@ -765,16 +787,16 @@ body{background:#05081A}
 </div>
 
 <div style="background: rgba(12,17,44,0.55); border: 1px solid #222B52; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font-size: 17px; display: flex; align-items: center; gap: 10px"><span style="width: 30px; height: 30px; border-radius: 10px; background: linear-gradient(135deg, #2F7BFF, #6A4DFF); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800; flex-shrink: 0">2</span>Fotos da empresa <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; border: 1px solid #222B52; color: #9AA5C6">OPCIONAL</span></h3>
+<h3 style="margin: 0; font-size: 17px; display: flex; align-items: center; gap: 10px"><span style="width: 30px; height: 30px; border-radius: 10px; background: linear-gradient(135deg, #1F7BFF, #00B4FF); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800; flex-shrink: 0">2</span>Fotos da empresa <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; border: 1px solid #222B52; color: #9AA5C6">OPCIONAL</span></h3>
 <p style="margin: 0; font-size: 13px; color: #C9D2EE">Tem fotos da empresa? Envie abaixo. <strong style="color: #E8EDFB">Não tem?</strong> Deixe em branco: ao gerar o site, a IA cria automaticamente 5 fotos do nicho em alta qualidade.</p>
 <label style="position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 110px; padding: 16px; border-radius: 18px; border: 2px dashed {{ atl.b_fotos }}; background: rgba(8,11,30,0.6); cursor: pointer; text-align: center; color: #C9D2EE; font-size: 14px">
 <input type="file" accept="image/*" multiple onChange="{{ atl.onPhotos }}" style="position: absolute; inset: 0; opacity: 0; cursor: pointer">
 <strong style="color: #FFFFFF">Clique para escolher as fotos</strong>
 <span style="font-size: 12px; color: #9AA5C6">Até 12 fotos (fachada, produtos, equipe, ambiente). A primeira vira a foto principal.</span>
 </label>
-<button onClick="{{ atl.aiPhotos }}" disabled="{{ atl.aiBusy }}" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid #4FB0FF; background: rgba(47,123,255,0.18); color: #FFFFFF; font-size: 15px; font-weight: 700; cursor: pointer; opacity: {{ atl.aiOpacity }}">{{ atl.aiLabel }}</button>
+<button onClick="{{ atl.aiPhotos }}" disabled="{{ atl.aiBusy }}" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid #3DB8FF; background: rgba(31,123,255,0.18); color: #FFFFFF; font-size: 15px; font-weight: 700; cursor: pointer; opacity: {{ atl.aiOpacity }}">{{ atl.aiLabel }}</button>
 <sc-if value="{{ atl.hasAiMsg }}" hint-placeholder-val="{{ false }}">
-<span role="status" style="font-size: 13px; color: #8EC5FF">{{ atl.aiMsg }}</span>
+<span role="status" style="font-size: 13px; color: #7CCBFF">{{ atl.aiMsg }}</span>
 </sc-if>
 <sc-if value="{{ atl.hasPhotos }}" hint-placeholder-val="{{ false }}">
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 10px">
@@ -790,7 +812,7 @@ body{background:#05081A}
 </div>
 
 <div style="background: rgba(12,17,44,0.55); border: 1px solid #222B52; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font-size: 17px; display: flex; align-items: center; gap: 10px"><span style="width: 30px; height: 30px; border-radius: 10px; background: linear-gradient(135deg, #2F7BFF, #6A4DFF); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800; flex-shrink: 0">3</span>Modelo do site <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; border: 1px solid #222B52; color: #9AA5C6">7 MODELOS</span></h3>
+<h3 style="margin: 0; font-size: 17px; display: flex; align-items: center; gap: 10px"><span style="width: 30px; height: 30px; border-radius: 10px; background: linear-gradient(135deg, #1F7BFF, #00B4FF); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800; flex-shrink: 0">3</span>Modelo do site <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; border: 1px solid #222B52; color: #9AA5C6">7 MODELOS</span></h3>
 <p style="margin: 0; font-size: 13px; color: #9AA5C6">Escolha o visual ou deixe a IA escolher pelo nicho. Depois de criar, dá para trocar de modelo na hora, sem gastar outra criação.</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 100%), 1fr)); gap: 10px">
 <sc-for list="{{ atl.models }}" as="md" hint-placeholder-count="8">
@@ -810,9 +832,9 @@ body{background:#05081A}
 </div>
 
 <div style="background: rgba(12,17,44,0.55); border: 1px solid #222B52; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font-size: 17px; display: flex; align-items: center; gap: 10px"><span style="width: 30px; height: 30px; border-radius: 10px; background: linear-gradient(135deg, #2F7BFF, #6A4DFF); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800; flex-shrink: 0">4</span>Efeito premium <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; border: 1px solid #222B52; color: #9AA5C6">OPCIONAL</span></h3>
+<h3 style="margin: 0; font-size: 17px; display: flex; align-items: center; gap: 10px"><span style="width: 30px; height: 30px; border-radius: 10px; background: linear-gradient(135deg, #1F7BFF, #00B4FF); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800; flex-shrink: 0">4</span>Efeito premium <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 999px; border: 1px solid #222B52; color: #9AA5C6">OPCIONAL</span></h3>
 <label style="display: flex; align-items: flex-start; gap: 12px; padding: 14px; border-radius: 16px; border: 1px solid #222B52; background: rgba(8,11,30,0.6); cursor: pointer">
-<input type="checkbox" checked="{{ atl.premium }}" onChange="{{ atl.togglePremium }}" style="width: 22px; height: 22px; margin: 2px 0 0; flex-shrink: 0; accent-color: #2F7BFF">
+<input type="checkbox" checked="{{ atl.premium }}" onChange="{{ atl.togglePremium }}" style="width: 22px; height: 22px; margin: 2px 0 0; flex-shrink: 0; accent-color: #1F7BFF">
 <span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 15px">Adicionar efeito premium de rolagem (opcional)</strong><span style="font-size: 12px; color: #9AA5C6">Uma animação que avança conforme o cliente rola a página, logo depois do topo do site. Precisa de uma sequência de imagens (frames).</span></span>
 </label>
 <sc-if value="{{ atl.premium }}" hint-placeholder-val="{{ false }}">
@@ -843,7 +865,7 @@ body{background:#05081A}
 <div role="status" style="padding: 12px 14px; border-radius: 14px; background: {{ atl.msgBg }}; border: 1px solid {{ atl.msgBorder }}; color: #FFFFFF; font-size: 14px; line-height: 1.45">{{ atl.msg }}</div>
 </sc-if>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
-<button class="btn" onClick="{{ atl.generate }}" disabled="{{ atl.busy }}" style="flex: 1 1 240px; min-height: 54px; padding: 0 24px; border: 0; border-radius: 999px; background: linear-gradient(135deg, #2F7BFF, #6A4DFF); color: #FFFFFF; font-size: 16px; font-weight: 800; cursor: pointer; box-shadow: 0 12px 30px rgba(37,99,235,0.35); opacity: {{ atl.goOpacity }}">{{ atl.goLabel }}</button>
+<button class="btn" onClick="{{ atl.generate }}" disabled="{{ atl.busy }}" style="flex: 1 1 240px; min-height: 54px; padding: 0 24px; border: 0; border-radius: 999px; background: linear-gradient(135deg, #1F7BFF, #00B4FF); color: #FFFFFF; font-size: 16px; font-weight: 800; cursor: pointer; box-shadow: 0 12px 30px rgba(37,99,235,0.35); opacity: {{ atl.goOpacity }}">{{ atl.goLabel }}</button>
 <sc-if value="{{ atl.done }}" hint-placeholder-val="{{ false }}">
 <button class="btn" onClick="{{ atl.openSite }}" style="flex: 1 1 140px; min-height: 54px; padding: 0 18px; border: 0; border-radius: 999px; background: #16A34A; color: #FFFFFF; font-size: 15px; font-weight: 700; cursor: pointer">Abrir site</button>
 <button class="ghost" onClick="{{ atl.downloadSite }}" style="flex: 1 1 140px; min-height: 54px; padding: 0 18px; border-radius: 999px; border: 1px solid #4ADE80; background: transparent; color: #FFFFFF; font-size: 15px; font-weight: 700; cursor: pointer">Baixar HTML</button>
@@ -891,8 +913,8 @@ body{background:#05081A}
 <h1 style="margin: 0; font-size: 30px; font-weight: 700; letter-spacing: -0.02em">Prompts de Abordagem</h1>
 <p style="margin: 0; color: #9AA5C6">Uma mensagem pronta para cada nicho. Escolha o idioma, copie e mande para a empresa no WhatsApp, Instagram ou e-mail.</p>
 </div>
-<div style="display: flex; flex-direction: column; gap: 10px; padding: 16px; border-radius: 20px; background: linear-gradient(150deg, rgba(47,123,255,0.18), rgba(12,17,44,0.85) 60%); border: 1px solid rgba(79,176,255,0.4)">
-<span style="font-size: 12px; font-weight: 800; letter-spacing: 0.1em; color: #8EC5FF">IDIOMA DO PROMPT</span>
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 16px; border-radius: 20px; background: linear-gradient(150deg, rgba(31,123,255,0.18), rgba(12,17,44,0.85) 60%); border: 1px solid rgba(79,176,255,0.4)">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: 0.1em; color: #7CCBFF">IDIOMA DO PROMPT</span>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
 <sc-for list="{{ prompts.langs }}" as="lg" hint-placeholder-count="6">
 <button onClick="{{ lg.pick }}" style="height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid {{ lg.border }}; background: {{ lg.bg }}; color: #FFFFFF; font-size: 14px; font-weight: 600; cursor: pointer">{{ lg.label }}</button>
@@ -911,7 +933,7 @@ body{background:#05081A}
 <sc-for list="{{ prompts.cards }}" as="pc" hint-placeholder-count="4">
 <article style="display: flex; flex-direction: column; gap: 14px; padding: 20px; border-radius: 22px; background: rgba(16,22,52,0.66); border: 1px solid #222B52; box-shadow: 0 14px 36px rgba(0,0,0,0.4)">
 <div style="display: flex; align-items: center; gap: 12px">
-<span style="flex-shrink: 0; width: 40px; height: 40px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #2F7BFF, #6A4DFF); font-size: 14px; font-weight: 800">{{ pc.num }}</span>
+<span style="flex-shrink: 0; width: 40px; height: 40px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #1F7BFF, #00B4FF); font-size: 14px; font-weight: 800">{{ pc.num }}</span>
 <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
 <h2 style="margin: 0; font-size: 17px; font-weight: 700; line-height: 1.25">{{ pc.title }}</h2>
 <span style="font-size: 13px; font-weight: 600; color: #4ADE80">Ticket {{ pc.ticket }}</span>
@@ -954,7 +976,7 @@ body{background:#05081A}
 <article class="lift" style="background: rgba(16,22,52,0.6); backdrop-filter: blur(16px); border: 1px solid #222B52; border-radius: 24px; padding: 18px; display: flex; flex-direction: column; gap: 14px">
 <button onClick="{{ f.open }}" aria-label="Ver prompt completo: {{ f.title }}" style="padding: 0; border: 0; background: transparent; color: #FFFFFF; text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
 <span style="display: flex; align-items: center; gap: 12px">
-<span style="width: 46px; height: 46px; flex-shrink: 0; border-radius: 14px; background: rgba(47,123,255,0.18); border: 1px solid rgba(47,123,255,0.45); display: flex; align-items: center; justify-content: center; color: #D6DEF5">
+<span style="width: 46px; height: 46px; flex-shrink: 0; border-radius: 14px; background: rgba(31,123,255,0.18); border: 1px solid rgba(31,123,255,0.45); display: flex; align-items: center; justify-content: center; color: #D6DEF5">
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ f.icon }}"></path></svg>
 </span>
 <span style="display: flex; flex-direction: column; gap: 2px">
@@ -964,7 +986,7 @@ body{background:#05081A}
 </span>
 <span style="font-size: 14px; color: #C9D2EE; line-height: 1.5">{{ f.preview }}</span>
 <span style="font-size: 14px; font-style: italic; font-weight: 600; color: #E8EDFB">“{{ f.slogan }}”</span>
-<span style="font-size: 12px; font-weight: 600; color: #8EC5FF">Toque para ver o prompt completo e as configurações</span>
+<span style="font-size: 12px; font-weight: 600; color: #7CCBFF">Toque para ver o prompt completo e as configurações</span>
 </button>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <button class="btn" onClick="{{ f.copy }}" style="height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: {{ primary }}; color: #FFFFFF; font-size: 14px; font-weight: 700; cursor: pointer">{{ f.copyLabel }}</button>
@@ -1134,7 +1156,7 @@ body{background:#05081A}
 <div class="screen" role="dialog" aria-modal="true" aria-label="Prompt do Google Flow" style="width: 100%; max-width: 720px; max-height: 100%; overflow: auto; background: #111938; border: 1px solid #222B52; border-radius: 24px; box-shadow: 0 24px 64px rgba(0,0,0,0.7); padding: 24px; display: flex; flex-direction: column; gap: 18px">
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
 <div style="display: flex; align-items: center; gap: 12px">
-<span style="width: 46px; height: 46px; flex-shrink: 0; border-radius: 14px; background: rgba(47,123,255,0.18); border: 1px solid rgba(47,123,255,0.45); display: flex; align-items: center; justify-content: center; color: #D6DEF5">
+<span style="width: 46px; height: 46px; flex-shrink: 0; border-radius: 14px; background: rgba(31,123,255,0.18); border: 1px solid rgba(31,123,255,0.45); display: flex; align-items: center; justify-content: center; color: #D6DEF5">
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ flowModal.icon }}"></path></svg>
 </span>
 <div style="display: flex; flex-direction: column; gap: 2px">
@@ -1195,15 +1217,15 @@ body{background:#05081A}
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
 </button>
 </div>
-<button class="ghost" onClick="{{ tourAgain }}" style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 16px; border: 1px solid rgba(79,176,255,0.35); background: rgba(47,123,255,0.08); color: #FFFFFF; cursor: pointer; text-align: left">
+<button class="ghost" onClick="{{ tourAgain }}" style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 16px; border: 1px solid rgba(79,176,255,0.35); background: rgba(31,123,255,0.08); color: #FFFFFF; cursor: pointer; text-align: left">
 <img src="./assets/c512f6b4fc3ef4f74081fb981b0e790e.webp" alt="" style="width: 40px; height: auto; flex-shrink: 0">
 <span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 15px">Ver tour de novo</strong><span style="font-size: 13px; color: #9AA5C6">O robô mostra de novo onde fica cada coisa no Strata.</span></span>
 </button>
 
 <div style="background: #0C1230; border: 1px solid #222B52; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #8EC5FF">Notificação de venda aprovada</h3>
+<h3 style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #7CCBFF">Notificação de venda aprovada</h3>
 <button role="switch" aria-checked="{{ cfg.notifOn }}" onClick="{{ cfg.toggleNotif }}" style="display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 14px; border: 1px solid #222B52; background: #070B1F; color: #FFFFFF; cursor: pointer; text-align: left">
-<img src="{{ cfg.notifIconSrc }}" alt="" style="width: 42px; height: 42px; object-fit: cover; border-radius: 11px; flex-shrink: 0; box-shadow: 0 0 14px rgba(47,123,255,0.6)">
+<img src="{{ cfg.notifIconSrc }}" alt="" style="width: 42px; height: 42px; object-fit: cover; border-radius: 11px; flex-shrink: 0; box-shadow: 0 0 14px rgba(31,123,255,0.6)">
 <span style="flex-grow: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 15px">Avisar no celular quando vender</strong><span style="font-size: 12px; color: {{ cfg.notifInk }}">{{ cfg.notifStatus }}</span></span>
 <span aria-hidden="true" style="width: 48px; height: 28px; border-radius: 999px; background: {{ cfg.notifTrack }}; position: relative; flex-shrink: 0; transition: background .2s"><span style="position: absolute; top: 3px; left: {{ cfg.notifKnob }}; width: 22px; height: 22px; border-radius: 999px; background: #FFFFFF; transition: left .2s"></span></span>
 </button>
@@ -1263,16 +1285,16 @@ body{background:#05081A}
 </button>
 </sc-if>
 <sc-if value="{{ cfg.needPerm }}" hint-placeholder-val="{{ false }}">
-<button class="btn" onClick="{{ cfg.askPerm }}" style="height: 48px; padding: 0 18px; border: 0; border-radius: 999px; background: #6A4DFF; color: #FFFFFF; font-size: 15px; font-weight: 700; cursor: pointer">🔔 Permitir no celular</button>
+<button class="btn" onClick="{{ cfg.askPerm }}" style="height: 48px; padding: 0 18px; border: 0; border-radius: 999px; background: #00B4FF; color: #FFFFFF; font-size: 15px; font-weight: 700; cursor: pointer">🔔 Permitir no celular</button>
 </sc-if>
 <sc-if value="{{ cfg.isOwner }}" hint-placeholder-val="{{ true }}">
-<button class="btn" onClick="{{ cfg.testNotif }}" style="align-self: flex-start; height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: linear-gradient(135deg, #2F7BFF, #6A4DFF); color: #FFFFFF; font-size: 14px; font-weight: 700; cursor: pointer">Testar notificação</button>
+<button class="btn" onClick="{{ cfg.testNotif }}" style="align-self: flex-start; height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: linear-gradient(135deg, #1F7BFF, #00B4FF); color: #FFFFFF; font-size: 14px; font-weight: 700; cursor: pointer">Testar notificação</button>
 </sc-if>
 <span style="font-size: 12px; color: #9AA5C6; line-height: 1.5">Dispara quando você marca uma venda como <strong style="color: #FFFFFF">Pago</strong> em Vendas. No iPhone, primeiro adicione o Strata à tela de início (Safari → Compartilhar → Adicionar à Tela de Início) e ative por lá.</span>
 </div>
 
 <div style="background: #0C1230; border: 1px solid #222B52; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
-<h3 style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #8EC5FF">Links de proposta</h3>
+<h3 style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #7CCBFF">Links de proposta</h3>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 500; color: #9AA5C6">
 <span>Seu nome (entra nas mensagens: “Olá, me chamo …”)</span>
 <input type="text" autocomplete="given-name" placeholder="Ex.: Matias" value="{{ cfg.owner }}" onInput="{{ cfg.onOwner }}" style="height: 46px; width: 100%; padding: 0 14px; border-radius: 12px; border: 1px solid #222B52; background: #070B1F; color: #FFFFFF; font-size: 15px">
@@ -1285,7 +1307,7 @@ body{background:#05081A}
 </div>
 
 <div style="background: #0C1230; border: 1px solid #222B52; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #8EC5FF">Dados</h3>
+<h3 style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #7CCBFF">Dados</h3>
 <span style="font-size: 13px; color: #9AA5C6">Apaga vendas, progresso da Academia, links, favoritos e configurações deste navegador e deixa o site zerado.</span>
 <button class="ghost" onClick="{{ cfg.reset }}" style="align-self: flex-start; height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #F5A524; background: transparent; color: #FFD58A; font-size: 14px; font-weight: 600; cursor: pointer">{{ cfg.resetLabel }}</button>
 </div>
@@ -1318,7 +1340,7 @@ class Component extends DCLogic {
         { url: '', notes: '', done: false },
         { url: '', notes: '', done: false }
       ],
-      agency: { name: '', logo: '', color: '#2F7BFF', themeV: 4, owner: '', contact: '', brandHeader: false, spaceBg: true, motion: true },
+      agency: { name: '', logo: '', color: '#1F7BFF', themeV: 4, owner: '', contact: '', brandHeader: false, spaceBg: true, motion: true },
       confirmReset: false,
       calc: { valor: '', dominio: '', hospedagem: '' },
       lang: 'pt',
@@ -1432,9 +1454,9 @@ class Component extends DCLogic {
           if (saved.agency && typeof saved.agency === 'object') {
             var oldTheme = saved.agency.themeV !== 4;
             base.agency = Object.assign(base.agency, saved.agency);
-            if (oldTheme && String(base.agency.color).toLowerCase() === '#3a' + '7bff') base.agency.color = '#2F7BFF';
+            if (oldTheme && String(base.agency.color).toLowerCase() === '#3a' + '7bff') base.agency.color = '#1F7BFF';
             base.agency.themeV = 4;
-            base.agency.color = '#2F7BFF'; base.agency.spaceBg = true; base.agency.motion = true; base.agency.brandHeader = false;
+            base.agency.color = '#1F7BFF'; base.agency.spaceBg = true; base.agency.motion = true; base.agency.brandHeader = false;
           }
           if (saved.calc && typeof saved.calc === 'object') base.calc = Object.assign(base.calc, saved.calc);
         }
@@ -1538,7 +1560,7 @@ class Component extends DCLogic {
     ctx.fillStyle = grad; ctx.fill();
     ctx.lineJoin = 'round'; ctx.lineCap = 'round';
     ctx.shadowColor = 'rgba(79,176,255,0.85)'; ctx.shadowBlur = 16;
-    ctx.strokeStyle = '#8EC5FF'; ctx.lineWidth = 2.5;
+    ctx.strokeStyle = '#7CCBFF'; ctx.lineWidth = 2.5;
     ctx.beginPath(); trace(); ctx.stroke();
     ctx.shadowBlur = 0;
     for (var k = 0; k < n; k++) {
@@ -1811,7 +1833,7 @@ class Component extends DCLogic {
 
   color() {
     var c = this.state.agency.color;
-    return /^#[0-9a-fA-F]{6}$/.test(c || '') ? c : '#2F7BFF';
+    return /^#[0-9a-fA-F]{6}$/.test(c || '') ? c : '#1F7BFF';
   }
 
   toastShow(msg) {
@@ -2133,15 +2155,15 @@ class Component extends DCLogic {
       add('Celular ' + mob, 'tel:' + (/^\s*\+/.test(mob) ? '+' : '') + mobDigits, 'transparent', '#222B52');
       add('SMS celular', 'sms:' + (/^\s*\+/.test(mob) ? '+' : '') + mobDigits, 'rgba(61,139,255,0.35)', '#5AA8FF');
     }
-    add('E-mail', c.email, 'rgba(47,123,255,0.35)', '#4FB0FF');
-    add('Instagram', c.instagram, 'linear-gradient(135deg, #6A4DFF, #F59E0B)', '#F472B6');
+    add('E-mail', c.email, 'rgba(31,123,255,0.35)', '#3DB8FF');
+    add('Instagram', c.instagram, 'linear-gradient(135deg, #00B4FF, #F59E0B)', '#F472B6');
     add('Facebook', c.facebook, 'rgba(37,99,235,0.85)', '#60A5FA');
     add('Messenger', c.facebook && /facebook\.com\/(?!profile\.php)([^/?#]+)/.exec(c.facebook) ? 'https://m.me/' + /facebook\.com\/([^/?#]+)/.exec(c.facebook)[1] : '', 'rgba(37,99,235,0.45)', '#60A5FA');
     add('Telegram', c.telegram, 'rgba(61,139,255,0.6)', '#5AA8FF');
     add('LinkedIn', c.linkedin, 'rgba(10,102,194,0.85)', '#60A5FA');
-    add('TikTok', c.tiktok, 'rgba(15,15,25,0.9)', '#4FB0FF');
+    add('TikTok', c.tiktok, 'rgba(15,15,25,0.9)', '#3DB8FF');
     add('YouTube', c.youtube, 'rgba(220,38,38,0.75)', '#F87171');
-    add('X / Twitter', c.twitter, 'rgba(15,15,25,0.9)', '#4FB0FF');
+    add('X / Twitter', c.twitter, 'rgba(15,15,25,0.9)', '#3DB8FF');
     add('Linktree', c.linktree, 'rgba(22,163,74,0.35)', '#4ADE80');
     if (!c.email) add('Procurar e-mail', google('email OR e-mail OR contato'), 'transparent', 'rgba(79,176,255,0.6)');
     if (!c.instagram) add('Procurar Instagram', google('instagram'), 'transparent', 'rgba(244,114,182,0.6)');
@@ -3048,7 +3070,7 @@ class Component extends DCLogic {
   }
   siteModels() {
     return [
-      { id: 'auto', name: 'A IA escolhe', desc: 'O melhor modelo para o nicho', bg: 'linear-gradient(135deg, #2F7BFF, #6A4DFF)', ink: '#FFFFFF', acc: '#E8EDFB', font: 'system-ui, sans-serif', sample: '✨' },
+      { id: 'auto', name: 'A IA escolhe', desc: 'O melhor modelo para o nicho', bg: 'linear-gradient(135deg, #1F7BFF, #00B4FF)', ink: '#FFFFFF', acc: '#E8EDFB', font: 'system-ui, sans-serif', sample: '✨' },
       { id: 'atelier', name: 'Ateliê', desc: 'Escuro, sofisticado, foto em tela cheia', bg: '#14110D', ink: '#F3EBDD', acc: '#C9A55C', font: "'Bodoni Moda', Didot, Georgia, serif", sample: 'Aa' },
       { id: 'luxo', name: 'Luxo', desc: 'Preto e dourado, centralizado', bg: '#080706', ink: '#F1E9DA', acc: '#D4AF37', font: "'Cormorant Garamond', Garamond, Georgia, serif", sample: 'Aa' },
       { id: 'clinica', name: 'Clínica', desc: 'Claro, limpo e confiável', bg: '#F4F8FC', ink: '#10233A', acc: '#2A5FD6', font: "'Bricolage Grotesque', system-ui, sans-serif", sample: 'Aa' },
@@ -3520,7 +3542,7 @@ class Component extends DCLogic {
     var totalEur = 0;
     var byStatus = {};
     var cnt = {};
-    var dots = { Pago: '#4ADE80', Pendente: '#F5A524', Negociando: '#8EC5FF' };
+    var dots = { Pago: '#4ADE80', Pendente: '#F5A524', Negociando: '#7CCBFF' };
     var pills = { Pago: 'rgba(74,222,128,0.14)', Pendente: 'rgba(245,165,36,0.14)', Negociando: 'rgba(142,197,255,0.16)' };
 
     var sales = st.sales.map(function (s, i) {
@@ -3536,15 +3558,15 @@ class Component extends DCLogic {
         title: s.nome || 'Site sem nome',
         sub: s.cliente || 'Cliente / país não informado',
         initial: (((s.nome || '').replace(/^\s*(site|loja|landing page|p[aá]gina)\s+(d[aoe]s?\s+)?/i, '') || s.cliente || '?').trim().charAt(0) || '?').toUpperCase(),
-        avatarBg: ['#2F7BFF', '#6A4DFF', '#3D8BFF', '#D97706', '#16A34A'][i % 5],
+        avatarBg: ['#1F7BFF', '#00B4FF', '#1F8BFF', '#D97706', '#16A34A'][i % 5],
         dateLabel: s.data ? s.data.split('-').reverse().join('/') : '—',
         open: st.openSale === s.id,
         chev: st.openSale === s.id ? '180deg' : '0deg',
-        rowBg: st.openSale === s.id ? 'rgba(47,123,255,0.12)' : 'transparent',
+        rowBg: st.openSale === s.id ? 'rgba(31,123,255,0.12)' : 'transparent',
         pillBg: pills[s.status] || 'rgba(142,197,255,0.16)',
-        pillColor: dots[s.status] || '#8EC5FF',
+        pillColor: dots[s.status] || '#7CCBFF',
         toggle: function () { self.setState({ openSale: st.openSale === s.id ? null : s.id }); },
-        dot: dots[s.status] || '#8EC5FF',
+        dot: dots[s.status] || '#7CCBFF',
         onNome: function (e) { self.setSale(s.id, 'nome', e.target.value); },
         onCliente: function (e) { self.setSale(s.id, 'cliente', e.target.value); },
         onValor: function (e) { self.setSale(s.id, 'valor', e.target.value); },
@@ -3591,7 +3613,7 @@ class Component extends DCLogic {
     ];
     function moduleVideos(i) { return videoSets[i] || []; }
     var modLooks = [
-      { color: '#3D8BFF', tint: 'rgba(61,139,255,0.5)', icon: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20' },
+      { color: '#1F8BFF', tint: 'rgba(61,139,255,0.5)', icon: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20' },
       { color: '#D97706', tint: 'rgba(217,119,6,0.5)', icon: 'M17 6.5A7 7 0 1 0 17 17.5M4 10h10M4 14h10' }
     ];
     var doneCount = 0;
@@ -3608,8 +3630,8 @@ class Component extends DCLogic {
         icon: look.icon, iconBg: look.color, tint: look.tint,
         cover: COVER,
         imgOpacity: on ? '0.75' : '0.45',
-        border: on ? '#8EC5FF' : 'rgba(47,123,255,0.45)',
-        shadow: on ? '0 0 0 4px rgba(47,123,255,0.35), 0 18px 40px rgba(47,123,255,0.45)' : '0 10px 28px rgba(0,0,0,0.5)',
+        border: on ? '#7CCBFF' : 'rgba(31,123,255,0.45)',
+        shadow: on ? '0 0 0 4px rgba(31,123,255,0.35), 0 18px 40px rgba(31,123,255,0.45)' : '0 10px 28px rgba(0,0,0,0.5)',
         lift: on ? 'translateY(-3px)' : 'none',
         cta: on ? '▶ Assistindo agora' : '▶ Começar módulo',
         ctaColor: on ? '#E8EDFB' : '#D6DEF5',
@@ -3620,8 +3642,8 @@ class Component extends DCLogic {
       var on = st.lesson === i;
       return {
         n: i + 1, name: name,
-        bg: on ? 'rgba(47,123,255,0.22)' : 'transparent',
-        border: on ? '#2F7BFF' : '#222B52',
+        bg: on ? 'rgba(31,123,255,0.22)' : 'transparent',
+        border: on ? '#1F7BFF' : '#222B52',
         pick: function () { self.setState({ lesson: i }); }
       };
     });
@@ -3635,11 +3657,11 @@ class Component extends DCLogic {
       var on = i === vi;
       return {
         n: i + 1, name: v.name, on: on,
-        bg: on ? 'linear-gradient(135deg, rgba(61,139,255,0.35), rgba(47,123,255,0.35))' : 'rgba(12,17,44,0.85)',
-        border: on ? '#9CCBFF' : 'rgba(47,123,255,0.5)',
+        bg: on ? 'linear-gradient(135deg, rgba(61,139,255,0.35), rgba(31,123,255,0.35))' : 'rgba(12,17,44,0.85)',
+        border: on ? '#9CCBFF' : 'rgba(31,123,255,0.5)',
         shadow: on ? '0 0 0 3px rgba(61,139,255,0.25), 0 12px 28px rgba(61,139,255,0.3)' : 'none',
-        numBg: on ? 'linear-gradient(135deg, #3D8BFF, #2F7BFF)' : '#1A2347',
-        playBg: on ? '#3D8BFF' : 'rgba(255,255,255,0.08)',
+        numBg: on ? 'linear-gradient(135deg, #1F8BFF, #1F7BFF)' : '#1A2347',
+        playBg: on ? '#1F8BFF' : 'rgba(255,255,255,0.08)',
         tag: on ? '▶ VOCÊ ESTÁ AQUI' : (i < vi ? 'AULA ANTERIOR' : 'PRÓXIMA AULA'),
         tagColor: on ? '#9CCBFF' : '#9AA5C6',
         pick: function () { self.setState({ lesson: i }); }
@@ -3845,7 +3867,7 @@ class Component extends DCLogic {
       return T.tpl.split('{N}').join(nicho).split('{CO}').join(block);
     };
     var badgeColors = {};
-    badgeColors[F] = '#4ADE80'; badgeColors[M] = '#F5A524'; badgeColors[A] = '#8EC5FF';
+    badgeColors[F] = '#4ADE80'; badgeColors[M] = '#F5A524'; badgeColors[A] = '#7CCBFF';
     var nichoNames = {
       en: ['immigration lawyers', 'psychologists and therapists', 'aesthetic and dental clinics', 'accountants for foreigners', 'Brazilian restaurants in Europe', 'premium barbershops and salons', 'language schools', 'real estate agencies for Brazilians in Europe', 'auto repair shops', 'gyms and personal trainers', 'architects and interior designers', 'veterinary clinics', 'home cleaning services', 'construction and renovation companies', 'clothing stores and boutiques', 'photographers and videomakers', 'document and paperwork services', 'nutritionists', 'pet shops', 'churches and Brazilian communities', 'physiotherapists and chiropractors', 'tattoo studios', 'florists', 'bakeries and pastry shops', 'music and dance schools', 'electricians and plumbers', 'moving companies', 'spas and massage studios', 'guesthouses and holiday rentals', 'driving schools'],
       es: ['abogados de inmigración', 'psicólogos y terapeutas', 'clínicas estéticas y dentales', 'contables para extranjeros', 'restaurantes brasileños en Europa', 'barberías premium y salones', 'escuelas de idiomas', 'inmobiliarias para brasileños en Europa', 'talleres mecánicos', 'gimnasios y entrenadores personales', 'arquitectos e interioristas', 'clínicas veterinarias', 'servicios de limpieza del hogar', 'constructoras y empresas de reformas', 'tiendas de ropa y boutiques', 'fotógrafos y videomakers', 'gestorías y trámites de documentación', 'nutricionistas', 'tiendas de mascotas', 'iglesias y comunidades brasileñas', 'fisioterapeutas y quiroprácticos', 'estudios de tatuaje', 'floristerías', 'panaderías y pastelerías', 'escuelas de música y baile', 'electricistas y fontaneros', 'empresas de mudanzas', 'spas y centros de masaje', 'alojamientos y casas rurales', 'autoescuelas'],
@@ -3913,7 +3935,7 @@ class Component extends DCLogic {
         },
         models: self.siteModels().map(function (m) {
           var on = (st.siteModel || 'auto') === m.id;
-          return Object.assign({}, m, { border: on ? '#4FB0FF' : '#222B52', ring: on ? '0 0 0 3px rgba(79,176,255,0.45)' : 'none', check: on ? '✓ Selecionado' : 'Escolher', checkInk: on ? '#8EC5FF' : '#7A86AE', pick: function () { self.save({ siteModel: m.id }); } });
+          return Object.assign({}, m, { border: on ? '#3DB8FF' : '#222B52', ring: on ? '0 0 0 3px rgba(79,176,255,0.45)' : 'none', check: on ? '✓ Selecionado' : 'Escolher', checkInk: on ? '#7CCBFF' : '#7A86AE', pick: function () { self.save({ siteModel: m.id }); } });
         }),
         canRetheme: atS.status === 'done' && !!(self.atLast && self.atLast.content),
         shareShow: atS.status === 'done' && !!atS.share,
@@ -3939,14 +3961,14 @@ class Component extends DCLogic {
         hasStrip: aFrames.length > 0,
         strip: aFrames.filter(function (_, k) { return k % step === 0; }).map(function (src, k) { return { src: src, label: 'Frame ' + (k * step + 1) }; }),
         hasMsg: !!atS.msg, msg: atS.msg || '',
-        msgBg: atS.status === 'error' ? 'rgba(220,38,38,0.16)' : (atS.status === 'done' ? 'rgba(34,197,94,0.16)' : 'rgba(47,123,255,0.16)'),
+        msgBg: atS.status === 'error' ? 'rgba(220,38,38,0.16)' : (atS.status === 'done' ? 'rgba(34,197,94,0.16)' : 'rgba(31,123,255,0.16)'),
         msgBorder: atS.status === 'error' ? 'rgba(248,113,113,0.5)' : (atS.status === 'done' ? 'rgba(74,222,128,0.5)' : 'rgba(79,176,255,0.5)'),
         busy: busy, goOpacity: busy ? '0.6' : '1',
         hasQuota: !!st.siteQuota,
         quotaPlan: st.siteQuota && st.siteQuota.plan === 'vitalicio' ? 'PLANO VITALÍCIO' : 'PLANO MENSAL',
         quotaLabel: !st.siteQuota ? '' : (st.siteQuota.limit ? Math.max(0, st.siteQuota.limit - st.siteQuota.used) + ' de ' + st.siteQuota.limit + ' criações de site restantes este mês' : 'Criações de site ilimitadas'),
         quotaHint: st.siteQuota && st.siteQuota.limit ? 'Renova todo dia 1º. Cada clique em “Gerar” conta 1 criação.' : '',
-        quotaBg: st.siteQuota && st.siteQuota.limit && st.siteQuota.used >= st.siteQuota.limit ? 'rgba(220,38,38,0.14)' : 'rgba(47,123,255,0.12)',
+        quotaBg: st.siteQuota && st.siteQuota.limit && st.siteQuota.used >= st.siteQuota.limit ? 'rgba(220,38,38,0.14)' : 'rgba(31,123,255,0.12)',
         quotaBorder: st.siteQuota && st.siteQuota.limit && st.siteQuota.used >= st.siteQuota.limit ? 'rgba(248,113,113,0.5)' : 'rgba(79,176,255,0.45)',
         quotaChipBg: st.siteQuota && st.siteQuota.limit ? '#F59E0B' : '#22C55E', quotaChipInk: '#0C1230',
         goLabel: busy ? 'Criando o site… (até 1 min)' : (atS.status === 'done' ? '✨ Gerar outra versão' : '✨ Gerar site com IA'),
@@ -3976,7 +3998,7 @@ class Component extends DCLogic {
       name: useBrand && ag.name ? ag.name : 'Strata',
       spacing: '-0.01em'
     };
-    var swatches = [['#2F7BFF', 'Roxo'], ['#2F6BFF', 'Azul'], ['#0E9F8E', 'Turquesa'], ['#D9488B', 'Rosa'], ['#E0752D', 'Laranja'], ['#2E9E5B', 'Verde']].map(function (c) {
+    var swatches = [['#1F7BFF', 'Roxo'], ['#2F6BFF', 'Azul'], ['#0E9F8E', 'Turquesa'], ['#D9488B', 'Rosa'], ['#E0752D', 'Laranja'], ['#2E9E5B', 'Verde']].map(function (c) {
       return {
         color: c[0], label: 'Cor ' + c[1],
         ring: primary.toLowerCase() === c[0].toLowerCase() ? '#FFFFFF' : 'transparent',
@@ -3990,8 +4012,8 @@ class Component extends DCLogic {
       onContact: function (e) { self.setIn('agency', 'contact', e.target.value); },
       notifOn: !!ag.notifOn, soundOn: ag.notifSound !== false, notifQty: Math.min(50, Math.max(1, +ag.notifQty || 1)),
       notifStatus: self.notifStatusText(), notifInk: ag.notifOn && self.notifPerm() === 'granted' ? '#86EFAC' : '#9AA5C6',
-      notifTrack: ag.notifOn ? 'linear-gradient(135deg, #2F7BFF, #6A4DFF)' : '#222B52', notifKnob: ag.notifOn ? '23px' : '3px',
-      soundTrack: ag.notifSound !== false ? 'linear-gradient(135deg, #2F7BFF, #6A4DFF)' : '#222B52', soundKnob: ag.notifSound !== false ? '23px' : '3px',
+      notifTrack: ag.notifOn ? 'linear-gradient(135deg, #1F7BFF, #00B4FF)' : '#222B52', notifKnob: ag.notifOn ? '23px' : '3px',
+      soundTrack: ag.notifSound !== false ? 'linear-gradient(135deg, #1F7BFF, #00B4FF)' : '#222B52', soundKnob: ag.notifSound !== false ? '23px' : '3px',
       toggleNotif: function () { self.toggleNotif(); },
       toggleSound: function () { self.setIn('agency', 'notifSound', ag.notifSound === false); },
       qtyUp: function () { self.setIn('agency', 'notifQty', Math.min(50, (+ag.notifQty || 1) + 1)); },
@@ -4003,9 +4025,9 @@ class Component extends DCLogic {
       notifValue: ag.notifValue || '',
       isBRL: ag.notifCur === 'BRL', isUSD: ag.notifCur === 'USD', isEUR: ag.notifCur !== 'BRL' && ag.notifCur !== 'USD',
       curSym: ag.notifCur === 'BRL' ? 'R$' : ag.notifCur === 'USD' ? 'US$' : '€',
-      brlBg: ag.notifCur === 'BRL' ? 'linear-gradient(135deg, #2F7BFF, #6A4DFF)' : 'transparent',
-      usdBg: ag.notifCur === 'USD' ? 'linear-gradient(135deg, #2F7BFF, #6A4DFF)' : 'transparent',
-      eurBg: ag.notifCur !== 'BRL' && ag.notifCur !== 'USD' ? 'linear-gradient(135deg, #2F7BFF, #6A4DFF)' : 'transparent',
+      brlBg: ag.notifCur === 'BRL' ? 'linear-gradient(135deg, #1F7BFF, #00B4FF)' : 'transparent',
+      usdBg: ag.notifCur === 'USD' ? 'linear-gradient(135deg, #1F7BFF, #00B4FF)' : 'transparent',
+      eurBg: ag.notifCur !== 'BRL' && ag.notifCur !== 'USD' ? 'linear-gradient(135deg, #1F7BFF, #00B4FF)' : 'transparent',
       curBRL: function () { self.setIn('agency', 'notifCur', 'BRL'); }, curEUR: function () { self.setIn('agency', 'notifCur', 'EUR'); }, curUSD: function () { self.setIn('agency', 'notifCur', 'USD'); },
       usdRate: ag.usdRate || '1,10',
       onUsdRate: function (e) { self.setIn('agency', 'usdRate', e.target.value.replace(/[^0-9.,]/g, '')); },
@@ -4134,7 +4156,7 @@ class Component extends DCLogic {
             match: !q || (d[0] + ' ' + (nichoNames.en[i] || '')).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().indexOf(q) !== -1,
             copied: st.copied === key,
             copyLabel: st.copied === key ? '✓ Prompt copiado' : 'Copiar prompt',
-            copyBg: st.copied === key ? '#16A34A' : 'linear-gradient(135deg, #2F7BFF, #6A4DFF)',
+            copyBg: st.copied === key ? '#16A34A' : 'linear-gradient(135deg, #1F7BFF, #00B4FF)',
             copy: function () { self.copyText(key, text); self.toastShow('Prompt copiado! Troque ' + L.emp + ' pelo nome da empresa.'); }
           };
         }).filter(function (c) { return c.match; });
@@ -4205,8 +4227,8 @@ class Component extends DCLogic {
       showMoreSales: function () { self.setState({ salesLimit: limit + 10 }); },
       salesCountLabel: 'Mostrando ' + shown.length + ' de ' + matched.length + (matched.length === 1 ? ' venda' : ' vendas') + (matched.length !== sales.length ? ' (filtradas de ' + sales.length + ')' : ''),
       kpis: [
-        { label: 'Total em Euro', value: '€ ' + self.money(totalEur), sub: sales.length + (sales.length === 1 ? ' venda' : ' vendas'), color: '#2F7BFF', tint: 'rgba(47,123,255,0.35)', border: 'rgba(79,176,255,0.45)', icon: 'M17 6.5A7 7 0 1 0 17 17.5M4 10h10M4 14h10' },
-        { label: 'Total em Reais', value: 'R$ ' + self.money(totalEur * rate), sub: 'Cotação € 1 = R$ ' + self.money(rate), color: '#3D8BFF', tint: 'rgba(61,139,255,0.3)', border: 'rgba(156,203,255,0.4)', icon: 'M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6' },
+        { label: 'Total em Euro', value: '€ ' + self.money(totalEur), sub: sales.length + (sales.length === 1 ? ' venda' : ' vendas'), color: '#1F7BFF', tint: 'rgba(31,123,255,0.35)', border: 'rgba(79,176,255,0.45)', icon: 'M17 6.5A7 7 0 1 0 17 17.5M4 10h10M4 14h10' },
+        { label: 'Total em Reais', value: 'R$ ' + self.money(totalEur * rate), sub: 'Cotação € 1 = R$ ' + self.money(rate), color: '#1F8BFF', tint: 'rgba(61,139,255,0.3)', border: 'rgba(156,203,255,0.4)', icon: 'M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6' },
         { label: 'Já recebido', value: 'R$ ' + self.money((byStatus.Pago || 0) * rate), sub: (cnt.Pago || 0) + ' pagas · € ' + self.money(byStatus.Pago || 0), color: '#16A34A', tint: 'rgba(22,163,74,0.3)', border: 'rgba(74,222,128,0.4)', icon: 'M20 6 9 17l-5-5' },
         { label: 'A receber', value: 'R$ ' + self.money((byStatus.Pendente || 0) * rate), sub: (cnt.Pendente || 0) + ' pendentes · ' + (cnt.Negociando || 0) + ' negociando', color: '#D97706', tint: 'rgba(217,119,6,0.3)', border: 'rgba(251,191,36,0.4)', icon: 'M12 6v6l4 2M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z' }
       ],
@@ -4253,7 +4275,7 @@ class Component extends DCLogic {
           on: true, title: step.title, text: step.text, count: 'Passo ' + (t.i + 1) + ' de ' + steps.length,
           hx: h.x + 'px', hy: h.y + 'px', hw: h.w + 'px', hh: h.h + 'px', hr: h.w ? '18px' : '0',
           cx: (t.cx || 16) + 'px', cy: (t.cy || 80) + 'px', cw: (t.cw || 320) + 'px', vis: t.ready ? '1' : '0',
-          dots: steps.map(function (_, k) { return { bg: k === t.i ? '#4FB0FF' : 'rgba(255,255,255,0.22)', w: k === t.i ? '18px' : '7px' }; }),
+          dots: steps.map(function (_, k) { return { bg: k === t.i ? '#3DB8FF' : 'rgba(255,255,255,0.22)', w: k === t.i ? '18px' : '7px' }; }),
           hasBack: t.i > 0, nextLabel: t.i === steps.length - 1 ? 'Começar' : 'Próximo',
           next: function () { self.tourGo(t.i + 1); }, back: function () { self.tourGo(t.i - 1); }, skip: function () { self.tourEnd(); }
         };
