@@ -124,7 +124,7 @@ a{color:#7FE3F5}a:hover{color:#FFFFFF}
 .sora .btn{box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 8px 22px rgba(14,165,200,.28)}
 .sora article,.sora .card{border-color:rgba(150,200,225,.16)!important}
 .sora .lift:hover{border-color:rgba(127,227,245,.55)!important}
-.sora .brand-word{background:linear-gradient(180deg,#FFFFFF 0%,#C9D2DC 55%,#8D98A6 100%);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+.sora .brand-word{color:#F2F5F8!important}
 .sora h1{background:linear-gradient(180deg,#FFFFFF 10%,#B9C3CF 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none!important}
 .sora .magic-mascot img{animation:robotFloat 6s ease-in-out infinite}
 @keyframes robotFloat{0%,100%{transform:translateY(-5px)}50%{transform:translateY(5px)}}
@@ -180,7 +180,7 @@ a{color:#7FE3F5}a:hover{color:#FFFFFF}
 <sc-if value="{{ brand.standard }}" hint-placeholder-val="{{ true }}">
 <img src="./assets/845fb48ab3da4d7bb1ed155007e30c68.png" alt="" style="width: 42px; height: 42px; object-fit: contain; border-radius: 10px; filter: drop-shadow(0 0 10px rgba(56,140,245,0.45))">
 </sc-if>
-<span class="brand-word" style="font-family: Sora, Inter, system-ui, sans-serif; font-size: 22px; font-weight: 800; letter-spacing: {{ brand.spacing }}; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ brand.name }}</span>
+<span class="brand-word" style="font-family: Inter, system-ui, sans-serif; font-size: 21px; font-weight: 600; letter-spacing: {{ brand.spacing }}; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ brand.name }}</span>
 </div>
 <div style="display: flex; align-items: center; gap: 8px">
 <button class="ghost" onClick="{{ toggleSearch }}" aria-label="Buscar" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid #2B323D; background: transparent; color: #CDD4DD; cursor: pointer; display: flex; align-items: center; justify-content: center">
@@ -3958,8 +3958,8 @@ class Component extends DCLogic {
     var brand = {
       custom: useBrand && !!ag.logo,
       standard: !(useBrand && !!ag.logo),
-      name: useBrand && ag.name ? ag.name : 'STRATA',
-      spacing: useBrand && ag.name ? '0.01em' : '0.1em'
+      name: useBrand && ag.name ? ag.name : 'Strata',
+      spacing: '-0.01em'
     };
     var swatches = [['#0A7898', 'Roxo'], ['#2F6BFF', 'Azul'], ['#0E9F8E', 'Turquesa'], ['#D9488B', 'Rosa'], ['#E0752D', 'Laranja'], ['#2E9E5B', 'Verde']].map(function (c) {
       return {
