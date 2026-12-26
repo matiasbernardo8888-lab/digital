@@ -6,7 +6,7 @@
 <meta name="google" content="notranslate">
 <meta name="robots" content="noindex">
 <link rel="manifest" href="/manifest.webmanifest">
-<meta name="theme-color" content="#090B0F">
+<meta name="theme-color" content="#05081A">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
@@ -22,30 +22,30 @@
 <style>
   *{box-sizing:border-box}
   body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px;
-    background:radial-gradient(60% 50% at 50% 0%,rgba(14,165,200,.35),transparent 70%),#0E1116;color:#fff;
+    background:radial-gradient(60% 50% at 85% 0%,rgba(47,123,255,.28),transparent 70%),radial-gradient(55% 50% at 0% 100%,rgba(106,77,255,.22),transparent 70%),#05081A;color:#fff;
     font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
-  .card{width:100%;max-width:420px;background:rgba(24,29,37,.72);border:1px solid #2B323D;border-radius:24px;padding:28px;
+  .card{width:100%;max-width:420px;background:rgba(16,22,52,.72);border:1px solid #222B52;border-radius:24px;padding:28px;
     display:flex;flex-direction:column;gap:16px;box-shadow:0 18px 48px rgba(0,0,0,.55);backdrop-filter:blur(16px)}
   .brand{display:flex;align-items:center;gap:10px}
-  .brand img{width:44px;height:44px;filter:drop-shadow(0 0 10px rgba(56,217,245,.35))}
+  .brand img{width:44px;height:44px;filter:drop-shadow(0 0 10px rgba(79,176,255,.35))}
   .brand span{font-family:Inter,system-ui,sans-serif;font-size:21px;font-weight:600;letter-spacing:-.01em;color:#F2F5F8}
   h1{margin:0;font-size:26px}
-  p.sub{margin:0;color:#A3ADBA;font-size:15px}
-  .tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:4px;border-radius:999px;background:#13171D;border:1px solid #2B323D}
-  .tabs button{height:42px;border:0;border-radius:999px;background:transparent;color:#CDD4DD;font:600 14px inherit;font-family:inherit;cursor:pointer}
-  .tabs button[aria-selected=true]{background:#0A7898;color:#fff}
+  p.sub{margin:0;color:#9AA5C6;font-size:15px}
+  .tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:4px;border-radius:999px;background:#0C1230;border:1px solid #222B52}
+  .tabs button{height:42px;border:0;border-radius:999px;background:transparent;color:#C9D2EE;font:600 14px inherit;font-family:inherit;cursor:pointer}
+  .tabs button[aria-selected=true]{background:linear-gradient(135deg,#2F7BFF,#6A4DFF);color:#fff}
   form{display:flex;flex-direction:column;gap:14px}
-  label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500;color:#A3ADBA}
-  input[type=email],input[type=password]{height:46px;padding:0 14px;border-radius:12px;border:1px solid #2B323D;background:#13171D;color:#fff;font-size:16px;font-family:inherit}
-  input:focus,button:focus-visible{outline:2px solid #7FE3F5;outline-offset:1px}
-  .primary{height:48px;border:0;border-radius:999px;background:#0A7898;color:#fff;font-size:15px;font-weight:700;font-family:inherit;cursor:pointer}
+  label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500;color:#9AA5C6}
+  input[type=email],input[type=password]{height:46px;padding:0 14px;border-radius:12px;border:1px solid #222B52;background:#0C1230;color:#fff;font-size:16px;font-family:inherit}
+  input:focus,button:focus-visible{outline:2px solid #8EC5FF;outline-offset:1px}
+  .primary{height:48px;border:0;border-radius:999px;background:linear-gradient(135deg,#2F7BFF,#6A4DFF);color:#fff;font-size:15px;font-weight:700;font-family:inherit;cursor:pointer}
   .primary:disabled{opacity:.7;cursor:default}
-  .rules{margin:0;padding:0;list-style:none;display:grid;gap:4px;font-size:13px;color:#A3ADBA}
+  .rules{margin:0;padding:0;list-style:none;display:grid;gap:4px;font-size:13px;color:#9AA5C6}
   .rules li.ok{color:#4ADE80}
   .msg{padding:10px 14px;border-radius:12px;font-size:14px}
   .msg.err{background:rgba(220,38,38,.14);color:#FFB4B4}
   .msg.ok{background:rgba(34,197,94,.14);color:#BDF5CF}
-  .link{background:none;border:0;padding:0;color:#7FE3F5;font:14px inherit;font-family:inherit;text-decoration:underline;cursor:pointer;align-self:flex-start}
+  .link{background:none;border:0;padding:0;color:#8EC5FF;font:14px inherit;font-family:inherit;text-decoration:underline;cursor:pointer;align-self:flex-start}
   [hidden]{display:none !important}
 </style>
 </head>
