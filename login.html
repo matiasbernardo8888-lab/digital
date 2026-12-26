@@ -10,11 +10,11 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="apple-mobile-web-app-title" content="SORA">
+<meta name="apple-mobile-web-app-title" content="Strata">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
 <script>if('serviceWorker' in navigator)window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});</script>
-<title>Entrar | Sora</title>
+<title>Entrar | Strata</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Inter:wght@400;500;600;700&display=swap">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.js"></script>
@@ -51,8 +51,8 @@
 </head>
 <body data-page="login">
 <main class="card" aria-labelledby="titulo">
-  <div class="brand"><img src="assets/e9f39bf40d2658b1778ac6eb7ee21e5b.webp" alt=""><span>SORA</span></div>
-  <h1 id="titulo">Entrar na Sora</h1>
+  <div class="brand"><img src="assets/845fb48ab3da4d7bb1ed155007e30c68.png" alt="" style="border-radius:10px"><span>STRATA</span></div>
+  <h1 id="titulo">Entrar no Strata</h1>
   <p class="sub" id="subtitulo">Acesse seu painel de vendas e a Academia.</p>
 
   <div class="tabs" role="tablist" aria-label="Entrar ou criar conta">
@@ -118,7 +118,7 @@
   // Avisos vindos do painel (?error=...).
   var errorParam = new URLSearchParams(window.location.search).get('error');
   if (errorParam === 'sem_acesso') {
-    show('Sua conta não tem uma assinatura ativa do Sora. Se você já comprou, entre com o mesmo e-mail usado na compra. Se o problema continuar, fale com o suporte.');
+    show('Sua conta não tem uma assinatura ativa do Strata. Se você já comprou, entre com o mesmo e-mail usado na compra. Se o problema continuar, fale com o suporte.');
   } else if (errorParam === 'verificacao') {
     show('Não foi possível confirmar seu acesso agora. Verifique sua internet e entre novamente.');
   }
@@ -138,7 +138,7 @@
     $('tab-cadastro').setAttribute('aria-selected', String(!login));
     $('form-login').hidden = !login;
     $('form-cadastro').hidden = login;
-    $('titulo').textContent = login ? 'Entrar na Sora' : 'Criar conta na Sora';
+    $('titulo').textContent = login ? 'Entrar no Strata' : 'Criar conta no Strata';
     $('subtitulo').textContent = login ? 'Acesse seu painel de vendas e a Academia.' : 'Leva menos de um minuto.';
     clear();
   }

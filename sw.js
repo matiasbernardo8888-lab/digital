@@ -1,5 +1,5 @@
 // SORA service worker: deixa o app instalável e mostra as notificações de venda.
-const CACHE = 'sora-shell-v1';
+const CACHE = 'sora-shell-v2';
 self.addEventListener('install', (e) => { self.skipWaiting(); });
 self.addEventListener('activate', (e) => { e.waitUntil(self.clients.claim()); });
 

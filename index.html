@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="google" content="notranslate">
 <meta http-equiv="content-language" content="pt-BR">
-<title>SORA — Dashboard</title>
+<title>Strata — Dashboard</title>
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#090B0F">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="apple-mobile-web-app-title" content="SORA">
-<meta name="application-name" content="SORA">
+<meta name="apple-mobile-web-app-title" content="Strata">
+<meta name="application-name" content="Strata">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
 <script>if('serviceWorker' in navigator)window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});</script>
@@ -137,7 +137,7 @@ a{color:#7FE3F5}a:hover{color:#FFFFFF}
 <sc-if value="{{ tour.on }}" hint-placeholder-val="{{ false }}">
 <div style="position: fixed; inset: 0; z-index: 90; pointer-events: auto">
 <div aria-hidden="true" style="position: fixed; left: {{ tour.hx }}; top: {{ tour.hy }}; width: {{ tour.hw }}; height: {{ tour.hh }}; border-radius: {{ tour.hr }}; box-shadow: 0 0 0 9999px rgba(4,6,9,0.74), 0 0 0 3px #38D9F5, 0 0 28px rgba(56,217,245,0.55); transition: left .35s ease, top .35s ease, width .35s ease, height .35s ease; pointer-events: none"></div>
-<div class="tour-card glass-bar" role="dialog" aria-modal="true" aria-label="Tour do SORA" style="position: fixed; left: {{ tour.cx }}; top: {{ tour.cy }}; width: {{ tour.cw }}; opacity: {{ tour.vis }}; transition: opacity .25s ease, left .35s ease, top .35s ease; display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: 22px; border: 1px solid rgba(150,200,225,0.3); background: rgba(22,27,35,0.96); color: #FFFFFF; box-shadow: 0 24px 60px rgba(0,0,0,0.6)">
+<div class="tour-card glass-bar" role="dialog" aria-modal="true" aria-label="Tour do Strata" style="position: fixed; left: {{ tour.cx }}; top: {{ tour.cy }}; width: {{ tour.cw }}; opacity: {{ tour.vis }}; transition: opacity .25s ease, left .35s ease, top .35s ease; display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: 22px; border: 1px solid rgba(150,200,225,0.3); background: rgba(22,27,35,0.96); color: #FFFFFF; box-shadow: 0 24px 60px rgba(0,0,0,0.6)">
 <div style="display: flex; align-items: center; gap: 12px">
 <img src="./assets/c512f6b4fc3ef4f74081fb981b0e790e.webp" alt="" style="width: 54px; height: auto; flex-shrink: 0; filter: drop-shadow(0 0 10px rgba(56,217,245,0.35))">
 <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
@@ -165,7 +165,7 @@ a{color:#7FE3F5}a:hover{color:#FFFFFF}
 <sc-if value="{{ saleToast.show }}" hint-placeholder-val="{{ false }}">
 <div role="status" aria-live="polite" class="sale-toast glass-bar" style="position: fixed; top: calc(12px + env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); z-index: 60; width: min(420px, calc(100% - 24px)); display: flex; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 20px; background: rgba(26,31,40,0.96); border: 1px solid rgba(56,217,245,0.55); box-shadow: 0 18px 48px rgba(0,0,0,0.7), 0 0 24px rgba(14,165,200,0.35); backdrop-filter: blur(12px)">
 <img src="{{ saleToast.icon }}" alt="" style="width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0; object-fit: cover">
-<span style="display: flex; flex-direction: column; gap: 2px; min-width: 0; flex-grow: 1"><span style="display: flex; justify-content: space-between; gap: 8px"><strong style="font-size: 15px">{{ saleToast.title }}</strong><span style="font-size: 11px; color: #A3ADBA; white-space: nowrap">SORA · agora</span></span><span style="font-size: 13px; color: #CDD4DD; white-space: pre-line">{{ saleToast.body }}</span></span>
+<span style="display: flex; flex-direction: column; gap: 2px; min-width: 0; flex-grow: 1"><span style="display: flex; justify-content: space-between; gap: 8px"><strong style="font-size: 15px">{{ saleToast.title }}</strong><span style="font-size: 11px; color: #A3ADBA; white-space: nowrap">Strata · agora</span></span><span style="font-size: 13px; color: #CDD4DD; white-space: pre-line">{{ saleToast.body }}</span></span>
 </div>
 </sc-if>
 
@@ -178,7 +178,7 @@ a{color:#7FE3F5}a:hover{color:#FFFFFF}
 <img src="{{ logo }}" alt="" style="width: 40px; height: 40px; object-fit: contain; border-radius: 8px">
 </sc-if>
 <sc-if value="{{ brand.standard }}" hint-placeholder-val="{{ true }}">
-<img src="./assets/e9f39bf40d2658b1778ac6eb7ee21e5b.webp" alt="" style="width: 46px; height: 46px; object-fit: contain; filter: drop-shadow(0 0 10px rgba(56,217,245,0.35))">
+<img src="./assets/845fb48ab3da4d7bb1ed155007e30c68.png" alt="" style="width: 42px; height: 42px; object-fit: contain; border-radius: 10px; filter: drop-shadow(0 0 10px rgba(56,140,245,0.45))">
 </sc-if>
 <span class="brand-word" style="font-family: Sora, Inter, system-ui, sans-serif; font-size: 22px; font-weight: 800; letter-spacing: {{ brand.spacing }}; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ brand.name }}</span>
 </div>
@@ -596,7 +596,7 @@ a{color:#7FE3F5}a:hover{color:#FFFFFF}
 <sc-if value="{{ radar.preview }}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border-radius: 999px; background: #F59E0B; color: #1A1206; font-size: 11px; font-weight: 800; letter-spacing: 0.1em">MODO PRÉVIA</span>
 <strong style="font-size: 16px; color: #FFFFFF">Estes resultados são só exemplos</strong>
-<span style="font-size: 14px; color: #E6EBF0; line-height: 1.45">Você está vendo a prévia do design, sem login. No site do SORA, com a sua conta, a busca encontra <strong>empresas reais</strong> sem site.</span>
+<span style="font-size: 14px; color: #E6EBF0; line-height: 1.45">Você está vendo a prévia do design, sem login. No site do Strata, com a sua conta, a busca encontra <strong>empresas reais</strong> sem site.</span>
 </sc-if>
 <sc-if value="{{ radar.live }}" hint-placeholder-val="{{ false }}">
 <span style="align-self: flex-start; padding: 3px 10px; border-radius: 999px; background: #F59E0B; color: #1A1206; font-size: 11px; font-weight: 800; letter-spacing: 0.1em">EXEMPLOS</span>
@@ -1158,7 +1158,7 @@ a{color:#7FE3F5}a:hover{color:#FFFFFF}
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 500; color: #A3ADBA"><span>Nome do escritório</span><input type="text" maxLength="60" placeholder="Silva &amp; Associados" value="{{ flowModal.vars.name }}" onChange="{{ flowModal.onName }}" style="height: 44px; width: 100%; padding: 0 12px; border-radius: 12px; border: 1px solid #2B323D; background: #13171D; color: #FFFFFF; font-size: 15px"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 500; color: #A3ADBA"><span>Cor da marca</span><input type="text" maxLength="40" placeholder="amarelo e branco" value="{{ flowModal.vars.color }}" onChange="{{ flowModal.onColor }}" style="height: 44px; width: 100%; padding: 0 12px; border-radius: 12px; border: 1px solid #2B323D; background: #13171D; color: #FFFFFF; font-size: 15px"></label>
 </div>
-<span style="font-size: 12px; color: #A3ADBA">As variáveis entram no prompt na hora. A cor pode ser em português (ex.: amarelo e branco) ou em código (#FFD700): o Sora converte para o Veo e pede que ela apareça só na luz, nos objetos e nas paredes, nunca escrita. O Veo pode errar letras do nome e do slogan; se acontecer, gere de novo ou deixe o nome vazio.</span>
+<span style="font-size: 12px; color: #A3ADBA">As variáveis entram no prompt na hora. A cor pode ser em português (ex.: amarelo e branco) ou em código (#FFD700): o Strata converte para o Veo e pede que ela apareça só na luz, nos objetos e nas paredes, nunca escrita. O Veo pode errar letras do nome e do slogan; se acontecer, gere de novo ou deixe o nome vazio.</span>
 </sc-if>
 </div>
 </div>
@@ -1182,7 +1182,7 @@ a{color:#7FE3F5}a:hover{color:#FFFFFF}
 </div>
 <button class="ghost" onClick="{{ tourAgain }}" style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 16px; border: 1px solid rgba(56,217,245,0.35); background: rgba(14,165,200,0.08); color: #FFFFFF; cursor: pointer; text-align: left">
 <img src="./assets/c512f6b4fc3ef4f74081fb981b0e790e.webp" alt="" style="width: 40px; height: auto; flex-shrink: 0">
-<span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 15px">Ver tour de novo</strong><span style="font-size: 13px; color: #A3ADBA">O robô mostra de novo onde fica cada coisa no SORA.</span></span>
+<span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 15px">Ver tour de novo</strong><span style="font-size: 13px; color: #A3ADBA">O robô mostra de novo onde fica cada coisa no Strata.</span></span>
 </button>
 
 <div style="background: #13171D; border: 1px solid #2B323D; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 14px">
@@ -1205,7 +1205,7 @@ a{color:#7FE3F5}a:hover{color:#FFFFFF}
 <span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 14px">Logo da notificação</strong><span style="font-size: 12px; color: #A3ADBA">{{ cfg.notifIconMsg }}</span></span>
 <div style="display: flex; gap: 6px; flex-wrap: wrap">
 <label class="ghost" style="display: inline-flex; align-items: center; height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #2B323D; color: #FFFFFF; font-size: 14px; font-weight: 600; cursor: pointer">Enviar logo<input type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml" onChange="{{ cfg.onNotifIcon }}" style="position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none"></label>
-<sc-if value="{{ cfg.hasNotifIcon }}" hint-placeholder-val="{{ false }}"><button class="ghost" onClick="{{ cfg.clearNotifIcon }}" style="height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #2B323D; background: transparent; color: #CDD4DD; font-size: 14px; cursor: pointer">Voltar ao SORA</button></sc-if>
+<sc-if value="{{ cfg.hasNotifIcon }}" hint-placeholder-val="{{ false }}"><button class="ghost" onClick="{{ cfg.clearNotifIcon }}" style="height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #2B323D; background: transparent; color: #CDD4DD; font-size: 14px; cursor: pointer">Voltar ao Strata</button></sc-if>
 </div>
 </div>
 <sc-if value="{{ cfg.isUSD }}" hint-placeholder-val="{{ false }}">
@@ -1243,7 +1243,7 @@ a{color:#7FE3F5}a:hover{color:#FFFFFF}
 </div>
 </div>
 <button role="switch" aria-checked="{{ cfg.soundOn }}" onClick="{{ cfg.toggleSound }}" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 12px; border-radius: 14px; border: 1px solid #2B323D; background: transparent; color: #FFFFFF; cursor: pointer; text-align: left">
-<span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 14px">Som de venda (“cha-ching”)</strong><span style="font-size: 12px; color: #A3ADBA">Toca com o SORA aberto. Com o app fechado, o celular usa o som de notificação dele.</span></span>
+<span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 14px">Som de venda (“cha-ching”)</strong><span style="font-size: 12px; color: #A3ADBA">Toca com o Strata aberto. Com o app fechado, o celular usa o som de notificação dele.</span></span>
 <span aria-hidden="true" style="width: 48px; height: 28px; border-radius: 999px; background: {{ cfg.soundTrack }}; position: relative; flex-shrink: 0"><span style="position: absolute; top: 3px; left: {{ cfg.soundKnob }}; width: 22px; height: 22px; border-radius: 999px; background: #FFFFFF; transition: left .2s"></span></span>
 </button>
 </sc-if>
@@ -1253,7 +1253,7 @@ a{color:#7FE3F5}a:hover{color:#FFFFFF}
 <sc-if value="{{ cfg.isOwner }}" hint-placeholder-val="{{ true }}">
 <button class="btn" onClick="{{ cfg.testNotif }}" style="align-self: flex-start; height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: linear-gradient(135deg, #0A7898, #2563EB); color: #FFFFFF; font-size: 14px; font-weight: 700; cursor: pointer">Testar notificação</button>
 </sc-if>
-<span style="font-size: 12px; color: #A3ADBA; line-height: 1.5">Dispara quando você marca uma venda como <strong style="color: #FFFFFF">Pago</strong> em Vendas. No iPhone, primeiro adicione o SORA à tela de início (Safari → Compartilhar → Adicionar à Tela de Início) e ative por lá.</span>
+<span style="font-size: 12px; color: #A3ADBA; line-height: 1.5">Dispara quando você marca uma venda como <strong style="color: #FFFFFF">Pago</strong> em Vendas. No iPhone, primeiro adicione o Strata à tela de início (Safari → Compartilhar → Adicionar à Tela de Início) e ative por lá.</span>
 </div>
 
 <div style="background: #13171D; border: 1px solid #2B323D; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
@@ -2248,7 +2248,7 @@ class Component extends DCLogic {
   // Chama a função gerar-site com a sessão do usuário.
   atApi(payload) {
     var client = window.soraAuth;
-    if (!client) return Promise.reject(new Error('Disponível no site do Sora, depois de entrar na sua conta.'));
+    if (!client) return Promise.reject(new Error('Disponível no site do Strata, depois de entrar na sua conta.'));
     return client.auth.getSession().then(function (r) {
       var s = r && r.data && r.data.session;
       if (!s) throw new Error('Faça login para criar sites.');
@@ -3072,7 +3072,7 @@ class Component extends DCLogic {
   atShare() {
     var self = this, client = window.soraAuth, html = self.genHtml, L = self.atLast || {}, c = L.content || {};
     if (!html) return;
-    if (!client) { self.atPatch({ share: { status: 'error', msg: 'O link da proposta funciona no site do Sora, com a sua conta.' } }); return; }
+    if (!client) { self.atPatch({ share: { status: 'error', msg: 'O link da proposta funciona no site do Strata, com a sua conta.' } }); return; }
     var info = self.atShareInfo || {};
     var empresa = (c.marca && c.marca.nome) || info.nome || '';
     var lang = c.idioma || 'pt';
@@ -3118,7 +3118,7 @@ class Component extends DCLogic {
     if (atS.aiBusy) { self.atPatch({ status: 'error', msg: 'Espere a IA terminar de criar as fotos.' }); return; }
     var aiPhotos = !photos.length;
     var client = window.soraAuth;
-    if (!client) { self.atPatch({ status: 'error', msg: 'Disponível no site do Sora, depois de entrar na sua conta.' }); return; }
+    if (!client) { self.atPatch({ status: 'error', msg: 'Disponível no site do Strata, depois de entrar na sua conta.' }); return; }
     var q = st.siteQuota;
     if (q && q.limit && q.used >= q.limit) { self.atPatch({ status: 'error', msg: 'Você já usou as ' + q.limit + ' criações de site deste mês do seu plano. Novas criações liberam no dia 1º do próximo mês.' }); return; }
     var genId = Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
@@ -3248,8 +3248,8 @@ class Component extends DCLogic {
     var closed = { menuOpen: false, showSettings: false, showSearch: false };
     var open = { menuOpen: true, showSettings: false, showSearch: false };
     return [
-      { st: Object.assign({ screen: 'dash' }, closed), title: 'Bem-vindo ao SORA! 👋', text: 'Em menos de 1 minuto eu te mostro onde fica cada coisa. O caminho é simples: achar empresas sem site → criar o site com IA → mandar a proposta → registrar a venda.' },
-      { st: closed, el: q('button[aria-label="Menu"]'), title: 'Seu menu', text: 'Toque aqui para abrir o menu. Todas as telas do SORA ficam nele.' },
+      { st: Object.assign({ screen: 'dash' }, closed), title: 'Bem-vindo ao Strata! 👋', text: 'Em menos de 1 minuto eu te mostro onde fica cada coisa. O caminho é simples: achar empresas sem site → criar o site com IA → mandar a proposta → registrar a venda.' },
+      { st: closed, el: q('button[aria-label="Menu"]'), title: 'Seu menu', text: 'Toque aqui para abrir o menu. Todas as telas do Strata ficam nele.' },
       { st: open, el: function () { return navBtn('Nichos'); }, title: '1. Nichos: ache clientes', text: 'Escolha um nicho (barbearia, dentista…) e toque em “Achar empresas” para ver empresas sem site na cidade que quiser. Dali mesmo você cria o site com IA.' },
       { st: open, el: function () { return navBtn('Prompts'); }, title: '2. Prompts: a mensagem pronta', text: 'Mensagens prontas para mandar às empresas pelo WhatsApp, já no idioma de cada país. É só copiar e enviar.' },
       { st: open, el: function () { return navBtn('Vendas'); }, title: '3. Vendas: registre o que vendeu', text: 'Fechou uma venda? Anote aqui. Marque “Pago” quando o cliente pagar e o faturamento aparece no Dashboard.' },
@@ -3332,7 +3332,7 @@ class Component extends DCLogic {
   }
   applyAppIcon(src) {
     // No iPhone a notificação usa o ícone do app da tela de início. Com logo própria, o ícone do app passa a ser essa logo
-    // (vale para quem adicionar o SORA à tela de início depois de enviar a logo, neste aparelho).
+    // (vale para quem adicionar o Strata à tela de início depois de enviar a logo, neste aparelho).
     try {
       var head = document.head, abs = location.origin + '/';
       var at = head.querySelector('link[rel="apple-touch-icon"]');
@@ -3342,7 +3342,7 @@ class Component extends DCLogic {
       if (!mf) return;
       if (!this.baseManifest) this.baseManifest = mf.getAttribute('href');
       if (!src) { mf.setAttribute('href', this.baseManifest); return; }
-      var m = { id: '/', name: 'SORA', short_name: 'SORA', start_url: abs + '?app=1', scope: abs, display: 'standalone', background_color: '#07051A', theme_color: '#07051A',
+      var m = { id: '/', name: 'Strata', short_name: 'Strata', start_url: abs + '?app=1', scope: abs, display: 'standalone', background_color: '#07051A', theme_color: '#07051A',
         icons: [{ src: src, sizes: '256x256', type: 'image/png', purpose: 'any' }] };
       if (this.manifestUrl) URL.revokeObjectURL(this.manifestUrl);
       this.manifestUrl = URL.createObjectURL(new Blob([JSON.stringify(m)], { type: 'application/manifest+json' }));
@@ -3355,9 +3355,9 @@ class Component extends DCLogic {
     var on = !!this.state.agency.notifOn, p = this.notifPerm();
     if (this.state.notifMsg) return this.state.notifMsg;
     if (!on) return 'Desligado';
-    if (this.isIOS() && !this.isInstalled()) return 'No iPhone só funciona pelo app: adicione o SORA à tela de início e abra por lá';
+    if (this.isIOS() && !this.isInstalled()) return 'No iPhone só funciona pelo app: adicione o Strata à tela de início e abra por lá';
     if (p === 'granted') return 'Ligado — as notificações caem no celular';
-    if (p === 'denied') return 'Bloqueado — libere as notificações do SORA nos Ajustes do celular';
+    if (p === 'denied') return 'Bloqueado — libere as notificações do Strata nos Ajustes do celular';
     if (p === 'unsupported') return 'Este navegador não mostra notificações no celular';
     return 'Falta permitir — toque em “Permitir no celular”';
   }
@@ -3449,7 +3449,7 @@ class Component extends DCLogic {
     var v = fixed > 0 ? fixed : this.num(sale.valor) * (brl ? rate : usd ? usdRate : 1);
     var title = 'Venda aprovada!';
     var body = 'Valor: ' + (brl ? 'R$ ' : usd ? 'US$ ' : '€ ') + this.money(v > 0 ? v : 0);
-    // silent: o próprio iPhone/Android não toca o “tum” dele; quem toca é o som de venda do SORA.
+    // silent: o próprio iPhone/Android não toca o “tum” dele; quem toca é o som de venda do Strata.
     var opts = { body: body, icon: ag.notifIcon || '/icons/notify-192.png', badge: '/icons/badge-96.png', silent: true, data: { url: '/' } };
     clearTimeout(self.notifRunT); (self.notifTimers || []).forEach(clearTimeout); self.notifTimers = [];
     var showOne = function (i) {
@@ -3958,7 +3958,7 @@ class Component extends DCLogic {
     var brand = {
       custom: useBrand && !!ag.logo,
       standard: !(useBrand && !!ag.logo),
-      name: useBrand && ag.name ? ag.name : 'SORA',
+      name: useBrand && ag.name ? ag.name : 'STRATA',
       spacing: useBrand && ag.name ? '0.01em' : '0.1em'
     };
     var swatches = [['#0A7898', 'Roxo'], ['#2F6BFF', 'Azul'], ['#0E9F8E', 'Turquesa'], ['#D9488B', 'Rosa'], ['#E0752D', 'Laranja'], ['#2E9E5B', 'Verde']].map(function (c) {
@@ -3994,8 +3994,8 @@ class Component extends DCLogic {
       curBRL: function () { self.setIn('agency', 'notifCur', 'BRL'); }, curEUR: function () { self.setIn('agency', 'notifCur', 'EUR'); }, curUSD: function () { self.setIn('agency', 'notifCur', 'USD'); },
       usdRate: ag.usdRate || '1,10',
       onUsdRate: function (e) { self.setIn('agency', 'usdRate', e.target.value.replace(/[^0-9.,]/g, '')); },
-      notifIconSrc: ag.notifIcon || './assets/e9f39bf40d2658b1778ac6eb7ee21e5b.webp', hasNotifIcon: !!ag.notifIcon,
-      notifIconMsg: st.notifIconMsg || (ag.notifIcon ? 'Usando a sua logo. No iPhone: envie pelo Safari e depois adicione à tela de início.' : 'Usando a logo do SORA. Envie a sua (PNG/SVG quadrado).'),
+      notifIconSrc: ag.notifIcon || './assets/845fb48ab3da4d7bb1ed155007e30c68.png', hasNotifIcon: !!ag.notifIcon,
+      notifIconMsg: st.notifIconMsg || (ag.notifIcon ? 'Usando a sua logo. No iPhone: envie pelo Safari e depois adicione à tela de início.' : 'Usando a logo do Strata. Envie a sua (PNG/SVG quadrado).'),
       clearNotifIcon: function () { self.setIn('agency', 'notifIcon', ''); self.applyAppIcon(''); self.setState({ notifIconMsg: '' }); },
       onNotifIcon: function (e) {
         var f = e.target.files && e.target.files[0]; e.target.value = '';
@@ -4143,7 +4143,7 @@ class Component extends DCLogic {
       closeMenu: function () { self.setState({ menuOpen: false }); },
       magicCards: this.magicCards,
       rev: this.buildRev(st, rate),
-      greeting: (function () { var h = new Date().getHours(); var g = h < 12 ? 'Bom dia' : h < 18 ? 'Boa tarde' : 'Boa noite'; var n = ''; return n ? g + ', ' + n + '. Seja bem-vindo(a) ao Sora' : g + ', seja bem-vindo(a) ao Sora'; })(),
+      greeting: (function () { var h = new Date().getHours(); var g = h < 12 ? 'Bom dia' : h < 18 ? 'Boa tarde' : 'Boa noite'; var n = ''; return n ? g + ', ' + n + '. Seja bem-vindo(a) ao Strata' : g + ', seja bem-vindo(a) ao Strata'; })(),
       magicMove: this.magicMove,
       magicTouch: this.magicTouch,
       magicLeave: this.magicLeave,
@@ -4245,7 +4245,7 @@ class Component extends DCLogic {
       })(),
       closeSettings: function () { self.setState({ showSettings: false, confirmReset: false }); },
       logo: st.agency.logo,
-      saleToast: st.saleToast ? Object.assign({ show: true }, st.saleToast, { icon: st.saleToast.icon || './assets/e9f39bf40d2658b1778ac6eb7ee21e5b.webp' }) : { show: false, title: '', body: '', icon: './assets/e9f39bf40d2658b1778ac6eb7ee21e5b.webp' },
+      saleToast: st.saleToast ? Object.assign({ show: true }, st.saleToast, { icon: st.saleToast.icon || './assets/845fb48ab3da4d7bb1ed155007e30c68.png' }) : { show: false, title: '', body: '', icon: './assets/845fb48ab3da4d7bb1ed155007e30c68.png' },
       hasLogo: !!st.agency.logo,
       noLogo: !st.agency.logo,
       logoMsg: st.logoMsg,
